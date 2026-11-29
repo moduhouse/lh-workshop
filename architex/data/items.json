@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T21:08:07+09:00",
+  "last_updated": "2026-11-29T21:08:14+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -1866,6 +1866,78 @@
       "lon": -75.7,
       "summary_ko": "캐나다 정부가 COP31 참가 성과를 정리하며 신규 국제 기후재원, 메탄 감축 혁신 이니셔티브 출범, 해양 분야 리더십 역할을 발표했다. 앞서 공개된 1억1,600만 캐나다달러 패키지는 5년간 130억 달러 지원 목표의 첫 집행분으로, 기후위험·조기경보시스템(CREWS) 최대 1,000만, 국가적응계획(NAP) 글로벌 네트워크 최대 1,200만 캐나다달러 등이 포함된다.",
       "confidence_note": "게시일 불명(URL 경로상 2026년 11월, COP31 폐막 전후로 추정). 1억1,600만 달러 세부 내역은 11월 13~16일 관련 보도 기반이며 결산 보도자료 원문은 미열람 — 메탄·해양 관련 세부 내용 미확인. 웹 검색 결과 요약 기반."
+    },
+    {
+      "id": "2026-11-29-central-java-banjarnegara-landslides-cilacap-floods",
+      "collected_at": "2026-11-29",
+      "published_date": "2026-11-29",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "인도네시아 중부자바 폭우에 산사태… 반자르네가라 4명 사망·2명 실종, 칠라짭 제방 붕괴로 수백 가구 침수",
+      "title_original": "Four dead, two missing as rains trigger landslides and floods in Indonesia's Central Java",
+      "source": "Malay Mail (신화통신 인용)",
+      "url": "https://www.malaymail.com/news/world/2026/11/29/four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesias-central-java/245260",
+      "region": "인도네시아 중부자바",
+      "source_countries": [
+        "MY"
+      ],
+      "related_countries": [
+        "ID"
+      ],
+      "lat": -7.4,
+      "lon": 109.7,
+      "summary_ko": "인도네시아 수색구조당국에 따르면 중부자바 반자르네가라 군에서 폭우로 인한 산사태가 발생해 4명이 숨지고 2명이 실종됐다. 인근 칠라짭 군에서는 11월 28일 하천 제방이 무너져 주택 수백 채가 침수됐다. 최근 발리·서부자바·아체 등 인도네시아 각지에서 우기 홍수·산사태가 잇따르고 있다.",
+      "confidence_note": "신화통신을 인용한 Malay Mail 보도의 검색 요약 기반이며 원문 미열람. 사망·실종자 수는 초기 집계로 변동 가능. 좌표는 반자르네가라 인근 근사치."
+    },
+    {
+      "id": "2026-11-22-dailymaverick-sa-coastal-communities-cop31",
+      "collected_at": "2026-11-29",
+      "published_date": "2026-11-22",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "COP31이 기후 경고를 울리는 사이… 생존을 위해 싸우는 남아공 해안 공동체",
+      "title_original": "As COP31 sounds climate warnings, SA's coastal communities fight to survive",
+      "source": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-22-as-cop31-sounds-climate-warnings-sas-coastal-communities-fight-to-survive/",
+      "region": "남아프리카공화국",
+      "source_countries": [
+        "ZA"
+      ],
+      "related_countries": [
+        "ZA",
+        "TR"
+      ],
+      "lat": -33.92,
+      "lon": 18.42,
+      "summary_ko": "남아공 해안 공동체가 해수면 상승·폭풍해일 등 기후 영향에 맞서 생존을 모색하는 현장을 다룬 기사다. 아프리카 협상그룹(AGN)은 COP31에서 적응재원을 2035년까지 연 1,200억 달러 이상으로 3배 확대할 것을 요구했으나, 선진국들의 반발로 최종 문안 반영이 막혔다고 전했다.",
+      "confidence_note": "게시일은 URL 경로(2026-11-22) 기준. 기사 원문 미열람, 검색 요약 기반이라 구체적 지역 사례는 미확인. 좌표는 케이프타운 근사치(대표 지점)."
+    },
+    {
+      "id": "2026-11-15-phys-climate-response-previous-warming",
+      "collected_at": "2026-11-29",
+      "published_date": null,
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"이미 얼마나 데워졌느냐가 관건\"… 배출 중단 후 기온 반응, 기존 온난화 수준에 좌우된다는 연구",
+      "title_original": "Climate response: Why previous warming makes all the difference",
+      "source": "Phys.org (Nature Climate Change 논문 소개, 영국 기상청 해들리센터 주도)",
+      "url": "https://phys.org/news/2026-11-climate-response-previous-difference.html",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "영국 기상청 해들리센터 주도(리버풀대 등 공동) 연구진이 Nature Climate Change에 발표한 연구로, 탄소 배출을 멈춘 뒤의 기온 반응이 그 시점까지 이미 진행된 온난화 정도에 따라 달라진다고 분석했다. 주저자 로라 깁스는 이 결과가 탄소예산 산정에 중요한 함의를 지닌다고 밝혔다.",
+      "confidence_note": "발표일은 검색 요약상 2026-11-15 전후이나 원문 미확인으로 null 처리. 단일 기후모델 결과라는 한계가 있음. 논문 DOI·원문 미열람, 검색 요약 기반."
     }
   ]
 }
