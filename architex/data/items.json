@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T21:08:14+09:00",
+  "last_updated": "2026-11-30T21:10:35+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -1938,6 +1938,77 @@
       "lon": null,
       "summary_ko": "영국 기상청 해들리센터 주도(리버풀대 등 공동) 연구진이 Nature Climate Change에 발표한 연구로, 탄소 배출을 멈춘 뒤의 기온 반응이 그 시점까지 이미 진행된 온난화 정도에 따라 달라진다고 분석했다. 주저자 로라 깁스는 이 결과가 탄소예산 산정에 중요한 함의를 지닌다고 밝혔다.",
       "confidence_note": "발표일은 검색 요약상 2026-11-15 전후이나 원문 미확인으로 null 처리. 단일 기후모델 결과라는 한계가 있음. 논문 DOI·원문 미열람, 검색 요약 기반."
+    },
+    {
+      "id": "2026-11-27-zambia-anticipatory-action-framework-2026-2030",
+      "collected_at": "2026-11-30",
+      "published_date": "2026-11-27",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "잠비아, '국가 선제대응 프레임워크 2026~2030' 출범… 예·경보 연동해 가뭄·홍수 전에 재원 먼저 푼다",
+      "title_original": "Zambia launches National Anticipatory Action Framework 2026–2030 to strengthen preparedness for droughts and floods",
+      "source": "UNICEF 잠비아",
+      "url": "https://www.unicef.org/zambia/press-releases/zambia-launches-national-anticipatory-action-framework-20262030-strengthen",
+      "region": "잠비아",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "ZM"
+      ],
+      "lat": -15.4,
+      "lon": 28.3,
+      "summary_ko": "잠비아 정부가 11월 27일 가뭄·홍수 대비를 위한 '국가 선제대응(Anticipatory Action) 프레임워크 2026~2030'을 출범시켰다. 기상 예보·조기경보를 근거로 재해 발생 전에 사전 합의된 재원과 조치를 가동하는 체계로, 11월 23~25일 총궤(Chongwe)에서 열린 국가 선제대응 모의훈련에 이어 발표됐다. 2026/27 우기 강한 엘니뇨가 예보된 가운데 나온 조치다.",
+      "confidence_note": "웹 검색 결과 발췌로만 확인(원문 미열람, WebFetch 접속 불가). 별도 검색에서는 프레임워크 출범을 다룬 다른 보도를 찾지 못해 교차검증 미완. 출처국은 UNICEF 본부 소재국(US) 기준. 좌표는 수도 루사카 근사값."
+    },
+    {
+      "id": "2026-11-30-khaosod-southern-thailand-heavy-rain-15-provinces",
+      "collected_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "태국 남부 15개 주에 호우 경보… 동·서 해안 70% 뇌우, 홍수 위험 지속",
+      "title_original": "Heavy rain warning issued for 15 provinces as flood risks persist in southern Thailand",
+      "source": "Khaosod English",
+      "url": "https://www.khaosodenglish.com/news/2026/11/30/heavy-rain-warning-issued-for-15-provinces-as-flood-risks-persist-in-southern-thailand/",
+      "region": "태국 남부",
+      "source_countries": [
+        "TH"
+      ],
+      "related_countries": [
+        "TH"
+      ],
+      "lat": 7.9,
+      "lon": 99.5,
+      "summary_ko": "태국 기상청(TMD)이 향후 24시간 남부 15개 주에 많게는 매우 강한 비를 예보하고, 동·서 해안 모두 지역의 70%에 뇌우가 예상된다고 밝혔다. 남부는 11월 중순부터 호우·돌발홍수 경보가 잇따라 발령돼 온 지역으로, 홍수 위험이 이어지고 있다.",
+      "confidence_note": "게시일은 URL 경로 기준. 원문 미열람(검색 결과 발췌 기반)이며 TMD 공식 특보 원문(11/29~30)은 확인하지 못함. 15개 주의 구체 명단 미확인. 좌표는 태국 남부 중심 근사값."
+    },
+    {
+      "id": "2026-11-20-nature-net-zero-net-negative-gone",
+      "collected_at": "2026-11-30",
+      "published_date": "2026-11-20",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"넷제로로는 되돌릴 수 없다\"… 덴마크·에티오피아 등 '순마이너스 배출국 그룹' 결성, 1.5℃ 복귀 목표",
+      "title_original": "Net zero emissions won’t reverse climate change — some nations look to ‘net negative’",
+      "source": "Nature (뉴스)",
+      "url": "https://www.nature.com/articles/d41586-026-03789-3",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "Nature는 넷제로 달성만으로는 이미 오른 기온을 되돌릴 수 없으며, 이번 세기 안에 1.5℃ 아래로 돌아가려면 '순마이너스(net negative)' 배출이 필요하다고 보도했다. COP31(튀르키예 안탈리아)에서는 8개국이 '순마이너스 배출국 그룹(GONE)'을 꾸려 다른 나라에 순마이너스 목표 채택을 촉구했고, 차기 공동의장은 덴마크와 에티오피아다. 다만 탄소제거 기술의 실효성과 감축 노력 분산 우려도 함께 제기됐다.",
+      "confidence_note": "게시일(2026-11-20)은 검색 결과 기준이며 전문 미열람(요약·재게재 기사 기반). 수집일보다 10일 앞선 보도로 '오늘의 신규 소식'은 아님. GONE 8개 회원국 전체 명단 미확인. 출처국은 Nature 발행사 소재국(GB) 기준."
     }
   ]
 }
