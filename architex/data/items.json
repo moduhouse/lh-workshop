@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T21:08:14+09:00",
+  "last_updated": "2026-12-03T21:08:48+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2145,6 +2145,79 @@
       "lon": -91.5,
       "summary_ko": "과테말라 서부 농민들은 기후변화로 비가 더 이르고 강하게 내리며 수확이 흔들리자 지역 종자은행에 보관된 토종 종자로 서리·홍수·폭염과 2018년 종자 부족 사태를 버텨냈다. 과테말라 비영리단체 ASOCUCH는 토종 종자 재배로 수확량이 세 배로 늘었다고 밝혔다. 다만 활동가들은 종자은행이 잠재력을 발휘하려면 정부 지원이 더 필요하다고 지적한다.",
       "confidence_note": "원문은 YES! Magazine 2025-03-26 기사로, Resilience.org가 2026-12-01 재게재(URL 날짜 기준). 검색 결과 요약 기반, 전문 미열람. '수확량 3배'는 ASOCUCH 자체 조사로 독립 검증되지 않음."
+    },
+    {
+      "id": "2026-12-03-afdb-sudan-adrifi-7p9m",
+      "collected_at": "2026-12-03",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "아프리카개발은행, 수단에 790만 달러 '재난위험금융' 사업 착수… 가뭄보험·사전재원 확보",
+      "title_original": "Sudan: AfDB launches $7.9 million programme to strengthen climate resilience",
+      "source": "African Development Bank (AfDB)",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/sudan-afdb-launches-79-million-programme-99082",
+      "region": "수단",
+      "source_countries": [
+        "CI"
+      ],
+      "related_countries": [
+        "SD"
+      ],
+      "lat": 15.5,
+      "lon": 32.5,
+      "summary_ko": "아프리카개발은행(AfDB) 그룹이 수단의 기후재난 예측과 재난 발생 전 재원 확보를 돕는 790만 달러 규모 '수단 아프리카 재난위험금융(ADRiFi)' 프로그램을 시작했다. 이 중 500만 달러는 기후충격 대비 금융보호에, 200만 달러는 아프리카위험역량(ARC)그룹을 통한 가뭄보험료에, 100만 달러는 극한가뭄 시범사업에 쓰이며, 세계식량계획(WFP)이 ARC와 함께 집행한다. 홍수위험 평가 고도화와 지역사회 보험 방안 검토도 포함된다.",
+      "confidence_note": "원문(AfDB·allAfrica) 사이트 접속 불가로 검색 결과 요약 기반, 전문 미열람. allAfrica 기사 ID(202612020553) 기준 12월 2일 전후 발표로 추정되나 발행일 미확인. 2021년 승인된 기존 ADRiFi 수단 사업(856만 달러)과의 관계(후속 단계 여부)는 확인되지 않음. AfDB 본부 소재국(코트디부아르)을 출처국으로 기재."
+    },
+    {
+      "id": "2026-12-03-nepal-august-flood-3915-missing-declared-dead",
+      "collected_at": "2026-12-03",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "네팔, 8월 홍수 실종자 3,915명 사망 공식 선언… 사망자 5,379명으로 늘어",
+      "title_original": "Nepal declares dead thousands missing since August floods",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/nepal-declares-dead-thousands-missing-august-floods-rcna612562",
+      "region": "네팔",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "NP",
+        "CN"
+      ],
+      "lat": 28.4,
+      "lon": 84.1,
+      "summary_ko": "네팔 재난당국이 8월 26일 홍수 이후 실종 신고된 5,285명 가운데 3,915명을 사망자로 공식 인정해 누적 사망자가 5,379명으로 늘었다. 수색·구조는 10월 종료됐으며, 기존 '12년 부재' 요건 대신 확인 절차를 거쳐 사망 선언이 가능하도록 법이 바뀐 데 따른 조치다. 중국 측 피해지역에서도 별도로 43명 사망, 519명 실종이 집계됐다.",
+      "confidence_note": "검색 결과 요약 기반, 원문 미열람(네트워크 제한). NBC 기사 발행일 미확인 — 서울경제(영문) 동일 보도 URL 날짜는 2026-12-03. 수습 시신 수는 1,451~1,453구로 매체별 상이. 8월 홍수 자체(원인·지역)는 본 데이터셋에 이전 수록 기록 없음."
+    },
+    {
+      "id": "2026-12-03-afp-world-crosses-2c-november-1p57-ytd",
+      "collected_at": "2026-12-03",
+      "published_date": null,
+      "type": "data_update",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "11월 월평균 2.05℃ 확정치 근접… 1~11월 평균 1.57℃로 2024년 연간 기록에 0.03℃ 차",
+      "title_original": "World crosses 2C warming threshold in November: AFP analysis",
+      "source": "The Korea Herald (AFP 통신 기사)",
+      "url": "https://www.koreaherald.com/article/10958105",
+      "region": "글로벌",
+      "source_countries": [
+        "KR",
+        "FR"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "AFP가 코페르니쿠스 기후변화서비스(C3S) 일별 예비자료를 분석한 결과 11월 전 지구 평균기온은 1850~1900년 대비 2.05℃ 높아, 관측 이래 월별 최대 편차이자 처음으로 2℃를 넘은 달로 집계됐다. 11월 28일 일일 편차는 2.3℃로 역대 최고였고, 2026년 1~11월 평균은 1.57℃로 2024년 연간 기록에 0.03℃ 못 미친다. 단일 월의 2℃ 초과는 장기 평균으로 판단하는 파리협정 목표 초과와는 다르다.",
+      "confidence_note": "검색 결과 요약 기반, 원문 미열람·발행일 미확인(12월 2~3일 추정). C3S 일별 예비자료 기반이며 공식 월간 기후 공보(12월 초 예정)에서 수치가 바뀔 수 있음. 직전 기록 비교 기준(2023년 11월 1.74℃ vs 2023년 12월 1.77℃)은 매체별로 엇갈림. 11월 30일(TIME)·12월 2일(Down To Earth) 수집 항목의 월말 집계 후속 보도."
     }
   ]
 }
