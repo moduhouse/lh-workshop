@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T21:07:44+09:00",
+  "last_updated": "2026-12-06T21:07:21+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2381,6 +2381,79 @@
       "lon": -75.5,
       "summary_ko": "국제 환경단체 네이처컨서번시(TNC)가 뉴욕주 기후회복력 보조금 프로그램의 7년차(FY27) 공모를 시작했다. 2026년에는 19건에 총 65만 달러를 지원했으며, 뉴욕 소재 비영리단체·지자체·원주민 부족정부·주정부 기관 등이 자연기반 회복력 사업으로 신청할 수 있고 마감은 2027년 1월 22일이다.",
       "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 요약에 근거. 2차 매체(Wisevoter) 보도로, 지원 규모·마감일은 TNC 공식 FY27 공모안내(RFA)와 대조 필요. 지역 단위 소규모 적응 재원 사례."
+    },
+    {
+      "id": "2026-12-03-ecuador-el-nino-rains-36-dead-151k-affected",
+      "collected_at": "2026-12-06",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "에콰도르, 엘니뇨 호우로 사망 36명·피해 15만 명 넘어… \"최대 강우는 아직 오지 않았다\"",
+      "title_original": "El Niño en Ecuador: 36 muertos y más de 151.000 afectados por las fuertes lluvias",
+      "source": "Extra (에콰도르)",
+      "url": "https://www.extra.ec/noticia/ecuador/el-nino-ecuador-muertos-afectados-lluvias-inundaciones-guayas-169853.html",
+      "region": "에콰도르 과야스",
+      "source_countries": [
+        "EC"
+      ],
+      "related_countries": [
+        "EC"
+      ],
+      "lat": -2.2,
+      "lon": -79.9,
+      "summary_ko": "8월 29일 국가 적색경보 발령 이후 엘니뇨성 호우로 에콰도르에서 36명이 숨지고 15만 명 이상이 피해를 입었다(12월 3일 집계 기준 보도). 국가위험관리청(SNGR)은 12월 4일 상황보고서 124호를 냈으며, 국가 엘니뇨 연구위원회(CN-ERFEN)는 2026-27 엘니뇨가 계속 강해지고 있어 12월~4월에 가장 큰 영향이 나타날 수 있다고 경고했다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 요약에 근거. 기사 게재일 미확인(12월 3일 집계 인용으로 추정되어 published_date는 null). 매체별 수치 차이 있음: SNGR 보고서 118호(12/1 기준) 사망 36명·피해 141,754명, Primicias 사망 35명·피해 135,865명 — 집계 시점 차이로 보이며 SNGR 원자료(SitRep 124호) 대조 필요."
+    },
+    {
+      "id": "2026-12-05-colombia-ideam-early-december-heat-el-nino",
+      "collected_at": "2026-12-06",
+      "published_date": "2026-12-05",
+      "type": "news",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "콜롬비아 기상청 \"12월 초 최고 38℃\" 경보… 건기·엘니뇨 겹쳐 평년 웃도는 더위",
+      "title_original": "Colombia Braces for High Temperatures in Early December, Authorities Warn",
+      "source": "Colombia One",
+      "url": "https://colombiaone.com/2026/12/05/colombia-high-temperatures-early-december/",
+      "region": "콜롬비아",
+      "source_countries": [
+        "CO"
+      ],
+      "related_countries": [
+        "CO"
+      ],
+      "lat": 4.6,
+      "lon": -74.1,
+      "summary_ko": "콜롬비아 수문기상환경연구원(IDEAM)이 건기 시작과 엘니뇨 영향으로 12월 초 여러 도시에서 최고기온이 38℃에 이를 수 있다고 경고했다. 2026년 12월 평균기온은 1991~2020년 평년값을 웃돌 것으로 전망됐다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 요약에 근거. 영문 2차 매체 보도로, 해당 도시 목록·기온 수치는 IDEAM 공식 예보와 대조 필요. 지도 좌표는 보고타 근사값."
+    },
+    {
+      "id": "2026-12-02-iucn-inhambane-cba-scale-community-nrm-committees",
+      "collected_at": "2026-12-06",
+      "published_date": "2026-12-02",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "IUCN·피스파크재단, 모잠비크 이냠바네 5개 마을에 주민 자원관리위원회 구성… 공동체 기반 적응(CBA-SCALE+) 확대",
+      "title_original": "IUCN and Peace Parks Foundation set up Natural Resource Management Committees in five communities in Inhambane under CBA-SCALE+",
+      "source": "fundsforNGOs News (IUCN 발표 인용)",
+      "url": "https://news.fundsforngos.org/2026/12/02/iucn-peace-parks-foundation-natural-resource-committees-inhambane-cba-scale/",
+      "region": "모잠비크 이냠바네주",
+      "source_countries": [
+        "CH"
+      ],
+      "related_countries": [
+        "MZ"
+      ],
+      "lat": -22.0,
+      "lon": 34.5,
+      "summary_ko": "국제자연보전연맹(IUCN)과 피스파크재단이 CBA-SCALE+ 사업의 일환으로 10월 26일~11월 9일 모잠비크 이냠바네주 마봇·이냐소로·고부로 지역 5개 마을에서 자연자원관리위원회(CGRN) 3곳과 30명 규모 주민 그룹을 꾸렸다. 이들은 보전·재조림·보전농업 등 현장 활동을 맡고, 사업단은 위원회의 법적 인정을 위한 서류를 당국에 제출할 계획이다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 요약에 근거. 1차 출처는 IUCN 웹 스토리(게재일 미확인), 2차 매체 게재일 2026-12-02. 활동 기간은 10~11월로 '최근 1~2일' 소식은 아님. 출처국은 IUCN 본부 소재국(CH), fundsforNGOs 소재국은 미반영."
     }
   ]
 }
