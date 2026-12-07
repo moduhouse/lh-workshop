@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T21:07:21+09:00",
+  "last_updated": "2026-12-07T21:07:25+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2454,6 +2454,56 @@
       "lon": 34.5,
       "summary_ko": "국제자연보전연맹(IUCN)과 피스파크재단이 CBA-SCALE+ 사업의 일환으로 10월 26일~11월 9일 모잠비크 이냠바네주 마봇·이냐소로·고부로 지역 5개 마을에서 자연자원관리위원회(CGRN) 3곳과 30명 규모 주민 그룹을 꾸렸다. 이들은 보전·재조림·보전농업 등 현장 활동을 맡고, 사업단은 위원회의 법적 인정을 위한 서류를 당국에 제출할 계획이다.",
       "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 요약에 근거. 1차 출처는 IUCN 웹 스토리(게재일 미확인), 2차 매체 게재일 2026-12-02. 활동 기간은 10~11월로 '최근 1~2일' 소식은 아님. 출처국은 IUCN 본부 소재국(CH), fundsforNGOs 소재국은 미반영."
+    },
+    {
+      "id": "2026-12-03-hong-kong-hottest-december-day-record",
+      "collected_at": "2026-12-07",
+      "published_date": "2026-12-03",
+      "type": "news",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "홍콩, 12월 최고기온 28.9℃ 경신…1884년 관측 이래 가장 더운 12월 하루",
+      "title_original": "Hong Kong swelters through hottest December day on record",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/hong-kong-swelters-through-hottest-december-day-on-record",
+      "region": "홍콩",
+      "source_countries": [
+        "FR"
+      ],
+      "related_countries": [
+        "HK"
+      ],
+      "lat": 22.3,
+      "lon": 114.2,
+      "summary_ko": "홍콩천문대가 12월 3일 오후 28.9℃를 기록해 종전 12월 최고기온(28.7℃)을 넘어섰다. 천문대는 9~11월 평균기온 26.6℃로 관측 사상 가장 더운 가을이었다며, 기후 온난화와 '매우 강한' 엘니뇨가 겹친 결과라고 설명했다. 이후 한랭전선 유입으로 기온이 8℃가량 떨어질 것으로 예보됐다.",
+      "confidence_note": "원문 미열람, 웹 검색 결과 요약 기반(The Standard·The Star·SCMP 등 동일 보도 교차 확인). 게재일은 URL 경로 기준. 종전 기록 28.7℃는 The Standard 보도 수치. 출처국은 Euronews 본사 소재국(FR) 기준."
+    },
+    {
+      "id": "2026-12-02-brazil-amazon-november-fires-20-year-high",
+      "collected_at": "2026-12-07",
+      "published_date": "2026-12-02",
+      "type": "news",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "브라질 아마존, 11월 화재 2만1,638건…20여 년 만에 11월 최다",
+      "title_original": "Brazilian Amazon sees highest November fire count in 20 years with 21,638 fire hotspots",
+      "source": "Malay Mail (AFP 인용)",
+      "url": "https://www.malaymail.com/news/world/2026/12/02/brazilian-amazon-sees-highest-november-fire-count-in-20-years-with-21638-fire-hotspots/245617",
+      "region": "브라질 아마존",
+      "source_countries": [
+        "MY"
+      ],
+      "related_countries": [
+        "BR"
+      ],
+      "lat": -3.5,
+      "lon": -62.0,
+      "summary_ko": "브라질 국립우주연구소(INPE)가 12월 1일 공개한 위성 자료에 따르면 2026년 11월 브라질 아마존의 화재 발생 지점은 2만1,638곳으로 2004년 이후 11월 기준 최다였다. 다만 1~11월 누적치는 극심한 가뭄이 덮친 2024년보다 크게 낮다. 아마존환경연구소(IPAM)의 아니 알렌카르는 \"아마존은 스스로 불타지 않는다\"며 인위적 방화를 지적했다.",
+      "confidence_note": "원문 미열람, AFP 기사를 전재한 매체들의 웹 검색 요약 기반. 게재일은 URL 경로 기준. 1차 출처는 AFP·INPE이며 출처국은 게재 매체(Malay Mail, MY) 기준으로 표기. 강한 엘니뇨와의 연관성은 기사에서 확인되지 않음."
     }
   ]
 }
