@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:07:25+09:00",
+  "last_updated": "2026-12-08T21:10:00+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2504,6 +2504,76 @@
       "lon": -62.0,
       "summary_ko": "브라질 국립우주연구소(INPE)가 12월 1일 공개한 위성 자료에 따르면 2026년 11월 브라질 아마존의 화재 발생 지점은 2만1,638곳으로 2004년 이후 11월 기준 최다였다. 다만 1~11월 누적치는 극심한 가뭄이 덮친 2024년보다 크게 낮다. 아마존환경연구소(IPAM)의 아니 알렌카르는 \"아마존은 스스로 불타지 않는다\"며 인위적 방화를 지적했다.",
       "confidence_note": "원문 미열람, AFP 기사를 전재한 매체들의 웹 검색 요약 기반. 게재일은 URL 경로 기준. 1차 출처는 AFP·INPE이며 출처국은 게재 매체(Malay Mail, MY) 기준으로 표기. 강한 엘니뇨와의 연관성은 기사에서 확인되지 않음."
+    },
+    {
+      "id": "2026-12-07-france-vivre-a-4c-adaptation-plan-50bn",
+      "collected_at": "2026-12-08",
+      "published_date": "2026-12-06",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "프랑스, '+4℃에서 살기' 기후적응 계획 발표… 5년간 500억 유로, 학교·병원·주택 폭염 대비",
+      "title_original": "Plan canicule : 50 milliards sur cinq ans, dont 25 milliards prêtés sur l'épargne réglementée",
+      "source": "France Épargne",
+      "url": "https://www.france-epargne.fr/news/plan-canicule-50-milliards-sur-cinq-ans-dont-25-milliards-pretes-sur-lepargne-reglementee.md",
+      "region": "프랑스",
+      "source_countries": [
+        "FR"
+      ],
+      "related_countries": [
+        "FR"
+      ],
+      "lat": 46.6,
+      "lon": 2.4,
+      "summary_ko": "프랑스 정부가 2100년 +4℃ 온난화를 전제로 한 적응 계획 '+4℃에서 살기, 프랑스가 적응한다(Vivre à +4°C)'를 내놓았다. 모니크 바르뷔 생태전환부 장관은 5년간 500억 유로(국가 직접 투자 250억 + 리브레A 등 규제저축 기반 예금공탁금고 신규 대출 250억)를 투입해 학교·병원·주택 등을 폭염에 대비시키겠다고 밝혔다. 2026년 여름 폭염 관련 사망 8천여 명 이후 나온 대책으로, 르포르테르(Reporterre) 등은 기존 조치·대출을 합산한 숫자라며 '신규 재원이 아니다'라고 비판했다.",
+      "confidence_note": "원문 미열람, 웹 검색 요약 기반. 게재일(12-06)은 검색 요약 기준이며 계획 공식 발표일은 12-06(장관 인터뷰)·12-07(정부 발표)로 보도가 엇갈림. 500억 유로 규모·재원 구성은 2차 매체 보도로만 확인, 생태전환부 공식 자료 미확인. 원문 URL이 .md 형태로 검색됨."
+    },
+    {
+      "id": "2026-12-03-paho-brazil-sao-paulo-minas-floods",
+      "collected_at": "2026-12-08",
+      "published_date": "2026-12-03",
+      "type": "data_update",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "PAHO 재해 모니터링: 브라질 상파울루·미나스제라이스 폭우로 홍수·산사태… 상파울루주 3명 사망",
+      "title_original": "Natural Hazards Monitoring - 3 December 2026",
+      "source": "PAHO/WHO (범미보건기구)",
+      "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026",
+      "region": "브라질 상파울루주",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "BR"
+      ],
+      "lat": -22.0,
+      "lon": -49.0,
+      "summary_ko": "범미보건기구(PAHO)의 12월 3일 자연재해 모니터링에 따르면 11월 30일~12월 1일 브라질 상파울루주와 미나스제라이스주에 폭우가 쏟아져 홍수·돌발홍수·산사태가 발생했다. 상파울루주에서는 린스(2명)와 자우(1명)에서 모두 3명이 숨졌다. 같은 보고서는 다른 중남미 국가에서 사망 36명·직접 피해 8만3천여 명이 집계됐다고 전했다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한), 웹 검색 결과 요약 기반. 수치는 초기 집계로 변동 가능. 사망 36명 집계 국가는 검색 요약에 명시되지 않음(기존 수록된 에콰도르 엘니뇨 호우 피해 36명과 같은 사안일 가능성). PAHO 본부 워싱턴DC 기준 US. 좌표는 린스·자우 일대 근사값."
+    },
+    {
+      "id": "2026-10-21-unep-emissions-gap-report-2026-point-of-return",
+      "collected_at": "2026-12-08",
+      "published_date": "2026-10-21",
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "[배경자료] UNEP 배출격차보고서 2026 '귀환점'… \"1.5℃ 초과 불가피, 현 공약대로면 2.6℃\"",
+      "title_original": "Emissions Gap Report 2026: The Point of Return",
+      "source": "UNEP (유엔환경계획)",
+      "url": "https://unep.org/en/publications/report/emissions-gap-report-2026",
+      "region": "글로벌",
+      "source_countries": [
+        "KE"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "유엔환경계획(UNEP)은 배출격차보고서 2026에서 파리협정 1.5℃ 한계 초과가 '임박했고 피할 수 없다'고 밝혔다. 초과 폭을 최소화하려면 2025년 대비 온실가스 배출을 2030년 18%, 2035년 45%, 2040년 69% 줄여야 하며, 각국 최신 공약을 모두 이행해도 2100년 2.6℃ 상승이 예상된다. 2035년 공약 기준 격차는 160억 t CO2e, 현행 정책 기준 220억 t CO2e다.",
+      "confidence_note": "COP31 이전인 2026-10-21 발표된 배경자료(12-08 관련 해설 기사 검색 중 확인). 원문 PDF 미열람, UNEP 게시 페이지·Carbon Brief 등 보도 요약 기반. UNEP 본부 나이로비 기준 KE."
     }
   ]
 }
