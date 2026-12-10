@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T21:10:00+09:00",
+  "last_updated": "2026-12-10T21:08:00+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2668,6 +2668,77 @@
       "lon": -94.54,
       "summary_ko": "12월 6일 새벽 강한 토네이도가 아칸소주 북서부 사일로암스프링스를 덮쳐 건물이 부서지고 전선이 끊기며 25명 이상이 다쳤으나 당국은 사망자는 없다고 밝혔다. 폭풍계가 동진하며 아칸소·루이지애나·미시시피에서 다수의 토네이도가 보고됐고, 테네시 전역에 홍수 경보가 내려졌다.",
       "confidence_note": "AP 배포 기사의 검색 결과 요약 기반. 일부 해외 매체는 남부 일대 사망 4명을 보도했으나 게재 날짜가 불분명해 미검증으로 판단, 반영하지 않음. 최종 피해 집계는 미국 기상청(NWS) 확인 필요."
+    },
+    {
+      "id": "2026-12-07-adb-philippines-ccap-sub3-650m",
+      "collected_at": "2026-12-10",
+      "published_date": "2026-12-07",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "ADB, 필리핀 기후변화행동프로그램(CCAP) 3차에 6억5천만 달러 정책차관 승인… 2026 NDC·국가적응계획 이행 지원",
+      "title_original": "ADB Approves $650 Million Loan to Advance Resilience in the Philippines",
+      "source": "아시아개발은행(ADB)",
+      "url": "https://www.adb.org/news/adb-approves-650-million-loan-advance-resilience-philippines",
+      "region": "필리핀",
+      "source_countries": [
+        "PH"
+      ],
+      "related_countries": [
+        "PH"
+      ],
+      "lat": 14.6,
+      "lon": 121.0,
+      "summary_ko": "아시아개발은행이 필리핀 기후변화행동프로그램(CCAP) 3차 사업에 6억5천만 달러 규모 정책기반 차관을 승인했다. 정부 시스템·부문 정책·투자 체계 전반에 기후 대응을 내재화하는 개혁을 지원하며, 필리핀의 2026년 국가온실가스감축목표(NDC)와 국가적응계획(2023~2050) 이행과 연계된다. 현지 언론은 기후 적응·식량안보·에너지 개혁을 주요 지원 분야로 소개했다.",
+      "confidence_note": "원문 페이지 직접 열람 불가(네트워크 제한), 웹 검색 결과 요약 기반. ADB 보도자료 날짜는 12월 7일로 표기되나 필리핀 언론(Philstar·Manila Times)은 12월 8일 승인으로 보도해 날짜 차이 있음. 8월 Tribune 보도는 3차 사업 규모를 7억5천만 달러로 언급해 최종 금액 구성 확인 필요."
+    },
+    {
+      "id": "2026-12-10-gaza-city-building-collapse-heavy-rain",
+      "collected_at": "2026-12-10",
+      "published_date": "2026-12-10",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "가자지구 폭우 속 피란민 거주 건물 지붕 붕괴… 노인 여성 1명 사망·2명 실종",
+      "title_original": "Elderly woman killed, 2 missing after building collapses amid heavy rains in Gaza",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/middle-east/elderly-woman-killed-2-missing-after-building-collapses-amid-heavy-rains-in-gaza/4153871",
+      "region": "팔레스타인 가자지구",
+      "source_countries": [
+        "TR"
+      ],
+      "related_countries": [
+        "PS"
+      ],
+      "lat": 31.5,
+      "lon": 34.47,
+      "summary_ko": "가자시티에서 폭우 속에 아파트 건물 지붕이 무너져 노인 여성 1명이 숨지고 남성 2명이 실종됐다고 가자 민방위청이 밝혔다. 건물에 피신해 있던 피란민 11가구는 안전하게 대피했다. 전쟁으로 손상된 건물과 천막촌이 겨울 폭우에 특히 취약한 상황이 이어지고 있다.",
+      "confidence_note": "검색 결과 요약 기반(원문 미열람). 피해 수치는 가자 민방위청 발표를 인용한 것으로 독립 검증되지 않음. 게재일은 기사 내 '목요일' 표현을 근거로 12월 10일로 판단."
+    },
+    {
+      "id": "2026-12-07-npj-north-atlantic-el-nino-record-2023-2024",
+      "collected_at": "2026-12-10",
+      "published_date": "2026-12-07",
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"2023~2024년 기록적 지구 기온, 이례적 북대서양 고온과 엘니뇨가 함께 만들었다\"… 2027년 추가 상승 가능성 시사",
+      "title_original": "Exceptional North Atlantic warming together with El Niño set the record global temperatures in 2023–2024",
+      "source": "npj Climate and Atmospheric Science (Nature Portfolio)",
+      "url": "https://www.nature.com/articles/s41612-026-01598-z",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "2023~2024년 지구 평균기온이 기록을 경신한 원인을 분석한 논문으로, 엘니뇨와 함께 북대서양의 이례적 해수면 온난화가 핵심 동인이었다고 결론지었다. 저자들은 현재 진행 중인 강한 엘니뇨를 고려할 때 전 지구 기온이 2027년까지 더 오를 수 있다고 시사했다.",
+      "confidence_note": "초록·검색 요약 기반(본문 미열람). 게재일(12월 7일)은 검색 결과 요약에 따른 것으로 저널 페이지 확인 필요. 출처국은 Nature Portfolio 본사(영국) 기준."
     }
   ]
 }
