@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T21:08:00+09:00",
+  "last_updated": "2026-12-11T21:07:46+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2739,6 +2739,76 @@
       "lon": null,
       "summary_ko": "2023~2024년 지구 평균기온이 기록을 경신한 원인을 분석한 논문으로, 엘니뇨와 함께 북대서양의 이례적 해수면 온난화가 핵심 동인이었다고 결론지었다. 저자들은 현재 진행 중인 강한 엘니뇨를 고려할 때 전 지구 기온이 2027년까지 더 오를 수 있다고 시사했다.",
       "confidence_note": "초록·검색 요약 기반(본문 미열람). 게재일(12월 7일)은 검색 결과 요약에 따른 것으로 저널 페이지 확인 필요. 출처국은 Nature Portfolio 본사(영국) 기준."
+    },
+    {
+      "id": "2026-12-08-nfwf-ncrf-50-7m-coastal-resilience-24-states",
+      "collected_at": "2026-12-11",
+      "published_date": "2026-12-08",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "미국 NFWF, 24개 연안 주 자연기반 해안 회복력 사업에 5,070만 달러 지원",
+      "title_original": "NFWF Announces $50.7 Million for Nature-Based Coastal Resilience Projects",
+      "source": "National Fish and Wildlife Foundation (GlobeNewswire 보도자료)",
+      "url": "https://globenewswire.com/news-release/2026/12/08/3417799/0/en/nfwf-announces-50-7-million-for-nature-based-coastal-resilience-projects.html",
+      "region": "미국 (연안 24개 주)",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 38.9,
+      "lon": -77.04,
+      "summary_ko": "미국 국립어류야생동물재단(NFWF)이 연안 24개 주의 자연기반해법(NbS) 해안 회복력 사업에 총 5,070만 달러를 지원한다고 발표했다. 국가해안회복력기금(NCRF) 2026년 공모(NOAA 등 공동 출연)의 선정 결과로 보인다. 2025년 회차(68건·7,800만 달러)보다 규모가 줄었다.",
+      "confidence_note": "총액·대상 주 수는 보도자료 제목과 검색 요약으로만 확인했다(원문 사이트 접속 불가). NCRF 회차라는 점과 선정 사업 수, 매칭 펀드는 확인하지 못했다. 게시일은 URL 경로 기준. 좌표는 NFWF 본부(워싱턴DC) 근사값이다."
+    },
+    {
+      "id": "2026-12-08-gaza-three-storms-103600-tents-damaged",
+      "collected_at": "2026-12-11",
+      "published_date": "2026-12-08",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "가자 겨울폭풍 세 차례에 텐트 10만3천여 동 침수·파손…피란민 22만 명 피해",
+      "title_original": "Rain turns 1,000 Gaza displacement camps into disaster areas",
+      "source": "Al-Monitor (AFP/로이터 인용 보도 종합)",
+      "url": "https://www.al-monitor.com/originals/2026/12/rain-turns-1000-gaza-displacement-camps-disaster-areas",
+      "region": "팔레스타인 가자지구",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "PS"
+      ],
+      "lat": 31.4,
+      "lon": 34.4,
+      "summary_ko": "가자지구 정부 미디어국은 11월 초 이후 폭풍 세 차례로 피란민 텐트 약 10만3,600동이 침수·파손돼 22만여 명이 피해를 입었다고 밝혔다. 회차별로는 11월 7일 약 7만 동, 12월 2일 2만2,500동, 12월 5일 밤 시작된 폭풍 1만1,130동이다. 피란민 캠프 1,000여 곳이 재난지역으로 선포됐다.",
+      "confidence_note": "수치는 가자 정부 미디어국 발표로, 독립 검증은 되지 않았다. 매체별로 103,600동과 103,630동이 섞여 있고, 중복 피해 텐트의 집계 방식도 불명확하다. 검색 요약 기준이며 원문은 열람하지 못했다. 게시일은 12월 7~8일 보도 시점으로 추정했다. 11-08 사태는 기존 항목 2026-11-12-gaza-floods-sandbank-collapse, 12-10 건물 붕괴는 2026-12-10-gaza-city-building-collapse-heavy-rain에서 다뤘다."
+    },
+    {
+      "id": "2026-12-08-ipcc-2027-partial-budget-deal-ar7-deferred",
+      "collected_at": "2026-12-11",
+      "published_date": "2026-12-08",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "IPCC, 온라인 회의서 2027년 부분 예산 막판 합의…AR7 일정은 내년 3월 싱가포르 총회로 미뤄",
+      "title_original": "Cited 8 December 2026: IPCC avoids budget 'precipice' | Atolls at risk | Climate monitoring at COP31",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cited-8-december-2026-ipcc-avoids-budget-precipice-atolls-at-risk-climate-monitoring-at-cop31",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "Carbon Brief 뉴스레터에 따르면 각국이 온라인 IPCC 회의에서 2027년 부분 예산에 막판 합의해 예산 공백 위기를 넘겼다(블룸버그 인용). 7차 평가보고서(AR7) 일정과 나머지 예산은 2027년 3월 싱가포르 총회에서 결정하기로 했다. 같은 호는 해수면 상승과 홍수가 환초 섬에 주는 위협을 다룬 신규 연구도 소개했다.",
+      "confidence_note": "검색 요약 기준이며 원문은 열람하지 못했다. 예산 액수와 회의 날짜는 확인하지 못했다. 10월 IPCC-65 정회(기존 항목 2026-11-01-ipcc65-suspend)의 후속 소식이다. 환초 연구의 저널·저자도 확인하지 못했다."
     }
   ]
 }
