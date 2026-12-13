@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:06:57+09:00",
+  "last_updated": "2026-12-13T21:07:22+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -2880,6 +2880,80 @@
       "lon": null,
       "summary_ko": "컬럼비아대 기후대학원이 11월 발표된 소속 연구진 논문을 정리한 가운데, 라몬트-도허티 지구관측소 아만다 페이 연구팀이 해양 모델(ECCO-Darwin)로 2000년부터 감축이 시작됐다면 바다의 탄소 흡수량이 얼마나 줄었을지를 시험한 연구가 포함됐다. 연구진은 배출이 감소할수록 해양 탄소흡수 변화도 탄소예산 계산에 반영해야 한다고 지적했다.",
       "confidence_note": "연구 모음(라운드업) 기사로, 개별 논문의 게재 학술지와 원 발표일은 확인하지 못함. 원문 페이지 직접 접속 불가로 웹 검색 요약에 근거함."
+    },
+    {
+      "id": "2026-12-11-intesa-enel-1bn-adaptation-resilience-loan",
+      "collected_at": "2026-12-13",
+      "published_date": "2026-12-11",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "인테사상파올로, 에넬에 10억 유로 '적응·회복력' 전용 대출…전력망·재생에너지 기후리스크 대비",
+      "title_original": "Enel and Intesa Sanpaolo sign 1 billion euro financing agreement",
+      "source": "Intesa Sanpaolo (보도자료) / Teleborsa",
+      "url": "https://group.intesasanpaolo.com/en/newsroom/press-releases/2026/12/enel-and-intesa-sanpaolo-sign-1-billion-euro-financing-agreement",
+      "region": "이탈리아 밀라노",
+      "source_countries": [
+        "IT"
+      ],
+      "related_countries": [
+        "IT"
+      ],
+      "lat": 45.46,
+      "lon": 9.19,
+      "summary_ko": "이탈리아 인테사상파올로 IMI 기업투자은행 부문이 12월 11일 전력기업 에넬(Enel)과 7년 만기 10억 유로 규모 대출 계약을 체결했다. '적응·회복력(A&R)' 분류 금융으로, 기후 위험의 영향을 예방·저감·관리하기 위한 배전망 회복력 강화, 재생에너지 설비·배터리 저장장치 투자에 쓰인다. 같은 은행이 2026년 3월 처음 도입한 A&R 전용 금융 상품의 후속 대형 거래다.",
+      "confidence_note": "보도자료 원문은 세션 네트워크 제한으로 직접 열람하지 못했고 웹 검색 결과 요약(Teleborsa·Option Finance 2026-12-11 보도 포함)에 근거함. 금리·신디케이션 여부 등 세부 조건은 미확인. 사업이 에넬 진출국 전반에서 이뤄질 수 있어 관련국은 본사 소재국(IT)만 표기."
+    },
+    {
+      "id": "2026-12-indus-basin-irrigation-climate-flood-priming-erl",
+      "collected_at": "2026-12-13",
+      "published_date": null,
+      "type": "paper",
+      "topics": [
+        "disaster",
+        "adaptation"
+      ],
+      "title_ko": "\"관개 확대가 인더스강 유역을 홍수에 '준비된' 땅으로\"…카디프대 연구, 빙하 융해론 반박",
+      "title_original": "Climate change and irrigation expansion precondition the Indus Basin for more frequent and extreme flooding (press release title approximated)",
+      "source": "Cardiff University / Environmental Research Letters (EurekAlert! 보도자료 경유)",
+      "url": "https://www.eurekalert.org/news-releases/1153953",
+      "region": "인더스강 유역(파키스탄)",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [
+        "PK",
+        "IN",
+        "CN",
+        "AF"
+      ],
+      "lat": 30.4,
+      "lon": 69.3,
+      "summary_ko": "영국 카디프대(브리스톨대·레딩대 공동) 연구진이 40여 년간의 습윤·건조 자료를 분석한 결과, 기후변화와 관개농업 확대가 결합해 인더스강 유역이 더 잦고 극단적인 홍수에 취약한 상태로 '사전 조건화'됐다고 밝혔다. 관개가 건조지를 연중 습윤하게 만들고 대기도 최근 수십 년간 습해지는 추세로 반전됐으며, 연구진은 홍수 위험 증가가 빙하 융해나 홍수 관리 부실만으로는 설명되지 않는다고 주장했다.",
+      "confidence_note": "EurekAlert! 보도자료와 2차 기사(Digital Information World, 2026-12 게재) 검색 요약에 근거하며 논문 원문·DOI·정확한 게재일은 확인하지 못해 published_date는 null(2026년 12월 초 보도로 추정). 원제목은 보도자료 내용으로 근사한 것임. 관련국은 2차 기사가 언급한 유역 공유국(PK·IN·CN·AF)."
+    },
+    {
+      "id": "2026-12-07-imo-net-zero-framework-postponed-2027",
+      "collected_at": "2026-12-13",
+      "published_date": "2026-12-07",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "IMO 해운 '넷제로 프레임워크' 또 불발…채택 2027년으로 연기",
+      "title_original": "IMO postpones Net-Zero Framework again",
+      "source": "SWZ|Maritime",
+      "url": "https://swzmaritime.nl/news/2026/12/07/imo-postpones-net-zero-framework-again/",
+      "region": "영국 런던(IMO 본부)",
+      "source_countries": [
+        "NL"
+      ],
+      "related_countries": [],
+      "lat": 51.5,
+      "lon": -0.12,
+      "summary_ko": "국제해사기구(IMO) 해양환경보호위원회(MEPC 85, 11월 30일~12월 4일)가 탄소가격제를 포함한 국제해운 넷제로 프레임워크를 채택하지 못해 2025년 10월에 이어 두 번째로 연기됐다. 미국·사우디·러시아 등이 반대를 주도한 것으로 전해졌으며, 배출량 산정 방식·청정연료 인센티브 등 일부 요소에는 잠정 합의가 이뤄졌다. 2027년 3~4월 회기간 협의를 거쳐 2027년 10월 MEPC 87 채택을 목표로 한다.",
+      "confidence_note": "MEPC 종료는 12월 4일로 수집 기준 '최근 1~2일'보다 다소 오래됐으나 기존 데이터에 미수록된 주요 국제협상 결과라 수록. 12월 4일 특별회기 취소 여부는 매체(OceanCare vs Agence Europe) 간 서술 차이 있음. 반대국 명단은 관측자 발언 기반. 원문 직접 열람 없이 검색 요약에 근거."
     }
   ]
 }
