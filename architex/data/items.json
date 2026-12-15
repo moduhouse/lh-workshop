@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T21:07:36+09:00",
+  "last_updated": "2026-12-15T21:07:15+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3046,6 +3046,74 @@
       "lon": -60.0,
       "summary_ko": "남극 최대 빙붕인 로스(Ross)와 필히너-론(Filchner–Ronne) 빙붕 아래 차가운 해양 공동이 급격히 따뜻해지는 티핑포인트가 각각 유효 지구온난화 약 4.6±0.4°C, 6.2±0.5°C에서 나타난다는 연구다. 연구진은 향후 수십 년의 기후정책으로 이 임계점을 피해 빙하 융해 가속과 해수면 상승을 막을 수 있다고 강조했다.",
       "confidence_note": "검색 결과 요약 기반(12월 11일 온라인 게재)으로 본문 미열람. 'effective global warming'의 정의·시나리오 조건은 원문 확인 필요. 출처국은 Nature 출판사(Springer Nature, 런던) 기준 GB로 표기. 좌표는 두 빙붕 사이 남극 내륙의 근사 지점."
+    },
+    {
+      "id": "2026-12-15-ghana-claps-63m-jirapa-launch",
+      "collected_at": "2026-12-15",
+      "published_date": "2026-12-15",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "가나 북부 소농 지키는 6,300만 달러 기후회복력 사업 지라파서 공식 출범…17개월 지연 만회 계획도",
+      "title_original": "Gov't and partners roll out US$63m climate resilience project in northern Ghana",
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/govt-and-partners-roll-out-us63m-climate-resilience-project-in-northern-ghana/",
+      "region": "가나 어퍼웨스트주 지라파",
+      "source_countries": [
+        "GH"
+      ],
+      "related_countries": [
+        "GH"
+      ],
+      "lat": 10.53,
+      "lon": -2.7,
+      "summary_ko": "녹색기후기금(GCF) 지원·유엔환경계획(UNEP) 이행의 '북부 가나 지속가능 생계를 위한 기후회복력 경관(FP265, CLAPS)' 사업이 어퍼웨스트주 지라파에서 공식 출범했다. 북부 사바나 생태권 3개 주 8개 군, 군별 약 15개 공동체의 소농을 가뭄·홍수·불규칙 강우로부터 보호하는 것이 목표로, 조기경보·기후회복형 농업·경관 복원을 포함하며 그간 17개월의 절차 지연을 만회할 가속 계획도 제시됐다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한) — 웹 검색 요약 기반. 게시일(12월 15일)은 검색 요약 기준이며 실제 출범 행사 일자는 미확인. 사업비는 보도상 6,300만 달러(GCF 무상지원 6,321만 달러), GCF 프로젝트 페이지 총사업비는 7,020만 달러. 출범 선언 인사의 이름이 매체(MyJoyOnline·NewsGhana)마다 다르게 표기됨. 좌표는 지라파 근사치."
+    },
+    {
+      "id": "2026-12-12-padang-pariaman-floods-landslides-8-districts",
+      "collected_at": "2026-12-15",
+      "published_date": "2026-12-13",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "인도네시아 서수마트라 파당파리아만 8개 군에 홍수·산사태…교량 파손, 주민 470여 명 피해",
+      "title_original": "Floods and landslides hit eight districts and damage bridges in Padang Pariaman, Indonesia",
+      "source": "The Watchers",
+      "url": "https://watchers.news/2026/12/13/floods-landslides-padang-pariaman-west-sumatra/",
+      "region": "인도네시아 서수마트라주 파당파리아만",
+      "source_countries": [],
+      "related_countries": [
+        "ID"
+      ],
+      "lat": -0.62,
+      "lon": 100.25,
+      "summary_ko": "인도네시아 국가재난관리청(BNPB)에 따르면 12월 12일 오후(현지시각 14시께) 집중호우와 불안정한 지반 탓에 서수마트라주 파당파리아만군 8개 군(郡)에서 홍수와 산사태가 발생해 교량 등이 파손됐다. 현지 보도(Okezone/RCTI+)는 피해 주민을 472명으로 집계했으며, 해당 군은 11월 19일부터 내년 1월 17일까지 60일간 수문기상 재난 비상경계 상태다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한) — 기사 제목과 웹 검색 요약에 근거. 피해 주민 472명은 RCTI+ 전재 기사 제목 기준이며 BNPB 원자료로 확인하지 못함. 사상자 여부 미확인. 일부 검색 결과의 '3만4천 명 피해' 수치는 2025년 말 재난에 관한 것으로 보여 제외함. The Watchers 소재국 불명확해 source_countries는 비워 둠. 좌표는 파당파리아만 근사치."
+    },
+    {
+      "id": "2026-12-10-met-office-2027-hottest-year-forecast",
+      "collected_at": "2026-12-15",
+      "published_date": "2026-12-10",
+      "type": "data_update",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "영국 기상청 \"2027년 관측 사상 가장 더운 해 될 가능성 매우 높아\"…산업화 이전 대비 1.70℃ 전망",
+      "title_original": "2027: Heading for a global temperature record",
+      "source": "영국 기상청(Met Office)",
+      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "영국 기상청이 2027년 전 지구 평균기온을 1850~1900년 대비 1.58~1.82℃(중앙값 1.70℃)로 예측하며, 현 최고 기록인 2024년(1.55℃)을 넘어 관측 사상 가장 더운 해가 될 가능성이 매우 높다고 밝혔다. 장기예보 책임자 애덤 스케이프는 관측 사상 가장 강한 엘니뇨가 대기로 방출하는 열 때문에 기록 경신이 '사실상 확실하다'고 말했다.",
+      "confidence_note": "원문 접속 불가(네트워크 제한) — Met Office 발표를 인용한 웹 검색 요약(Euronews 12-10, Nature World News 12-11 등)에 근거. 발표일 12월 10일은 2차 보도 기준. 공식 표현은 'very likely'이며 'virtually certain'은 스케이프의 인용 발언으로, 매체별 번역 표현이 다름."
     }
   ]
 }
