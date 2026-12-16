@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T21:07:15+09:00",
+  "last_updated": "2026-12-16T21:07:01+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3114,6 +3114,76 @@
       "lon": null,
       "summary_ko": "영국 기상청이 2027년 전 지구 평균기온을 1850~1900년 대비 1.58~1.82℃(중앙값 1.70℃)로 예측하며, 현 최고 기록인 2024년(1.55℃)을 넘어 관측 사상 가장 더운 해가 될 가능성이 매우 높다고 밝혔다. 장기예보 책임자 애덤 스케이프는 관측 사상 가장 강한 엘니뇨가 대기로 방출하는 열 때문에 기록 경신이 '사실상 확실하다'고 말했다.",
       "confidence_note": "원문 접속 불가(네트워크 제한) — Met Office 발표를 인용한 웹 검색 요약(Euronews 12-10, Nature World News 12-11 등)에 근거. 발표일 12월 10일은 2차 보도 기준. 공식 표현은 'very likely'이며 'virtually certain'은 스케이프의 인용 발언으로, 매체별 번역 표현이 다름."
+    },
+    {
+      "id": "2026-12-14-kintamani-bali-flash-flood-4-dead",
+      "collected_at": "2026-12-16",
+      "published_date": "2026-12-15",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "인도네시아 발리 킨타마니 돌발홍수 사망자 4명으로 늘어…마지막 실종자 바다서 발견",
+      "title_original": "Bali flash flood death toll rises to four after final victim found at sea, Indonesia",
+      "source": "The Watchers",
+      "url": "https://watchers.news/2026/12/15/kintamani-bali-flash-flood/",
+      "region": "인도네시아 발리",
+      "source_countries": [],
+      "related_countries": [
+        "ID"
+      ],
+      "lat": -8.25,
+      "lon": 115.35,
+      "summary_ko": "12월 14일 인도네시아 발리섬 방리 지역 킨타마니에서 발생한 돌발홍수로 사망자가 4명으로 늘었다. 마지막 실종자가 15일 바다에서 수습되며 수색이 종료됐다.",
+      "confidence_note": "원문 미열람 — 웹 검색 결과의 제목·요약에만 근거(발행일은 URL 경로 기준). 피해 규모·원인 등 세부 내용은 인도네시아 BNPB/발리 BPBD 공식 발표로 확인 필요. The Watchers 운영 소재국이 불분명해 source_countries는 비워 둠. 좌표는 킨타마니 근사값."
+    },
+    {
+      "id": "2026-12-09-nz-high-court-erp2-unlawful",
+      "collected_at": "2026-12-16",
+      "published_date": "2026-12-09",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "뉴질랜드 고등법원 \"정부 2차 배출감축계획(ERP2) 위법\"…재검토·재발표 명령",
+      "title_original": "Lawyers for Climate Action New Zealand Inc v Minister of Climate Change [2026] NZHC 3838",
+      "source": "뉴질랜드 법원(Courts of New Zealand)",
+      "url": "https://www.courtsofnz.govt.nz/cases/lawyers-for-climate-action-new-zealand-inc-v-minister-of-climate-change",
+      "region": "뉴질랜드",
+      "source_countries": [
+        "NZ"
+      ],
+      "related_countries": [
+        "NZ"
+      ],
+      "lat": -41.29,
+      "lon": 174.78,
+      "summary_ko": "뉴질랜드 고등법원이 12월 9일 정부의 2차 배출감축계획(ERP2)이 2026~2030 배출예산 준수에 대한 '충분한' 확신을 주지 못해 위법하다고 판결했다. 법원은 계획 공백을 막기 위해 계획을 취소하지는 않고 기후변화부 장관에게 재검토·재발표를 요구했으며, 1차 계획(ERP1) 변경 절차도 위법으로 판단했다. 원고는 Lawyers for Climate Action NZ와 Environmental Law Initiative다.",
+      "confidence_note": "판결문 원문 미열람 — 법원 사건 페이지와 보도(TimesLIVE·Devdiscourse 12-09 등)의 웹 검색 요약에 근거. 정부 항소 여부는 미확인. 좌표는 웰링턴 근사값."
+    },
+    {
+      "id": "2026-12-11-ghana-nap-20bn-adaptation-funding",
+      "collected_at": "2026-12-16",
+      "published_date": "2026-12-11",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "가나, 국가적응계획 이행 위해 200억 달러 이상 재원 확보 총력",
+      "title_original": "Government steps up efforts to secure funding for climate adaptation",
+      "source": "가나 통신(GNA)",
+      "url": "https://gna.org.gh/2026/12/government-steps-up-efforts-to-secure-funding-for-climate-adaptation/",
+      "region": "가나",
+      "source_countries": [
+        "GH"
+      ],
+      "related_countries": [
+        "GH"
+      ],
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary_ko": "가나 환경보호청(EPA)의 안트위-보아시아코 아모아 적응·기후회복력 국장은 2025~2030 국가적응계획(NAP) 이행에 200억 달러 이상이 필요하다며 재원 동원 노력을 강화하고 있다고 밝혔다. EPA는 환경·에너지·수자원·교통 부문 기관과 협력해 NAP 이행을 조율하고 있다.",
+      "confidence_note": "원문 미열람 — 웹 검색 요약에 근거, 발행일 12월 11일은 검색 요약 기준. 구체적 신규 공여처·약정액은 기사에 없음. 같은 GNA에 유사 제목 기사(ghana-steps-up-efforts...)가 하나 더 있어 동일 기사의 중복 게재일 수 있음. 좌표는 아크라 근사값."
     }
   ]
 }
