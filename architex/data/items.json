@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:07:01+09:00",
+  "last_updated": "2026-12-17T21:02:52+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3184,6 +3184,103 @@
       "lon": -0.19,
       "summary_ko": "가나 환경보호청(EPA)의 안트위-보아시아코 아모아 적응·기후회복력 국장은 2025~2030 국가적응계획(NAP) 이행에 200억 달러 이상이 필요하다며 재원 동원 노력을 강화하고 있다고 밝혔다. EPA는 환경·에너지·수자원·교통 부문 기관과 협력해 NAP 이행을 조율하고 있다.",
       "confidence_note": "원문 미열람 — 웹 검색 요약에 근거, 발행일 12월 11일은 검색 요약 기준. 구체적 신규 공여처·약정액은 기사에 없음. 같은 GNA에 유사 제목 기사(ghana-steps-up-efforts...)가 하나 더 있어 동일 기사의 중복 게재일 수 있음. 좌표는 아크라 근사값."
+    },
+    {
+      "id": "2026-12-15-twin-cyclones-bertrand-kaani-maldives",
+      "collected_at": "2026-12-17",
+      "published_date": "2026-12-15",
+      "type": "news",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "적도 양쪽 '쌍둥이 사이클론'… 카아니, 148년 만에 몰디브 직격 후 기록적 사이클론 베르트랑도 약화",
+      "title_original": "Record-breaking Cyclone Bertrand weakens after twin storm Kaani strikes the Maldives",
+      "source": "The Watchers",
+      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/",
+      "region": "몰디브(인도양 적도 부근)",
+      "source_countries": [],
+      "related_countries": [
+        "MV"
+      ],
+      "lat": 0.6,
+      "lon": 73.1,
+      "summary_ko": "12월 인도양 적도 남북에서 사이클론 카아니(북반구)와 베르트랑(남반구)이 나란히 발달한 드문 '쌍둥이 사이클론' 현상이 나타났다. 카아니는 12월 11일 몰디브 남부에 상륙해 수천 명이 대피했으며, 몰디브 기상청 기록상 1878년 이후 첫 직접 타격으로 알려졌다. 남반구의 베르트랑은 기록적 세력으로 발달한 뒤 약화 중이며, 강한 베르트랑의 상층 유출이 카아니의 발달을 억제했을 가능성이 제기됐다.",
+      "confidence_note": "원문 미열람(세션 네트워크 정책상 watchers.news 접속 불가) — 제목·게재일은 검색 결과 기준, 세부 사실은 EarthSky·Down To Earth·Deccan Herald 등 검색 요약을 교차 참고. 베르트랑이 '어떤 기록'을 깼는지는 미확인. 인명 피해는 보도 시점 기준 '보고 없음'. 매체 소재국 미상([]). 좌표는 몰디브 남부 아투 근사값."
+    },
+    {
+      "id": "2026-12-16-ireland-climate-action-plan-2026-2027",
+      "collected_at": "2026-12-17",
+      "published_date": "2026-12-16",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "아일랜드, 11개월 지연 끝에 '기후행동계획 2026/2027' 승인… 18개 기후 우선과제 제시",
+      "title_original": "Government approves Climate Action Plan 2026/2027",
+      "source": "아일랜드 정부(gov.ie, 기후·에너지·환경부)",
+      "url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/press-releases/government-approves-climate-action-plan-20262027/",
+      "region": "아일랜드",
+      "source_countries": [
+        "IE"
+      ],
+      "related_countries": [
+        "IE"
+      ],
+      "lat": 53.35,
+      "lon": -6.26,
+      "summary_ko": "아일랜드 정부가 2021년 기후법에 따른 네 번째 법정 갱신판인 '기후행동계획 2026/2027'을 승인하고 정부 역량을 집중할 18개 '기후 우선과제'를 제시했다. 2030년까지 배출량 51% 감축·2050년 기후중립이라는 법정 목표와 두 번째 탄소예산 기간(2026~2030) 진입에 맞춘 계획이다. 당초 11월 승인 예정에서 미뤄져 연말에야 나오면서, 야당 등에서는 사실상 2026년 계획을 '건너뛰었다'는 비판이 나왔다.",
+      "confidence_note": "원문 미열람(웹 검색 결과 요약 기반). 게재일 12-16은 검색 요약('정부가 오늘 승인')과 TheJournal.ie 12월 보도에 근거하며 보도자료 원문 날짜는 미확인. 18개 과제 세부 내용 미확인. 적응 전용 계획이 아닌 감축 중심 종합 기후계획. 좌표는 더블린 근사값."
+    },
+    {
+      "id": "2026-12-16-carbon-brief-cropped-amazon-fires-drc-ndc",
+      "collected_at": "2026-12-17",
+      "published_date": "2026-12-16",
+      "type": "news",
+      "topics": [
+        "climate_general",
+        "disaster"
+      ],
+      "title_ko": "카본브리프 '크롭드' 12월 16일호: 연말 아마존 산불 '핫스폿' 급증, 콩고민주공화국 새 기후공약",
+      "title_original": "Cropped 16 December 2026: Amazon fire 'hotspots' | DRC climate pledge | Chocolate Grinch",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch",
+      "region": "아마존(브라질)·콩고민주공화국",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [
+        "BR",
+        "CD"
+      ],
+      "lat": -3.47,
+      "lon": -62.2,
+      "summary_ko": "카본브리프의 토지·식량·자연 뉴스레터 '크롭드' 12월 16일호는 브라질 아마존의 연말 산불 급증(11월 화재 핫스폿 21,638건으로 2004년 이후 11월 최다, INPE 집계)과 현장 소방대원의 '기후 전쟁'이라는 증언을 다뤘다. 콩고민주공화국(DRC)이 COP31 계기로 제출한 3차 국가결정기여(NDC)에서 2035년까지 배출량 21% 감축을 약속한 내용과 미국 남부 캘리포니아의 콜로라도강 물 배분 감축 소식도 함께 실었다.",
+      "confidence_note": "원문 미열람(세션 네트워크 정책상 carbonbrief.org 접속 불가) — 검색 결과 요약 기반. 11월 핫스폿 수치는 Malay Mail(12-02, INPE 인용)에서 확인한 값으로 뉴스레터 본문 수치와 같은지 미확인. DRC 목표 연도는 자료마다 2030/2035로 엇갈리며(기존 NDC는 BAU 대비 2030년 21%), 2035년은 ACP(콩고 통신) 보도·검색 요약 기준이라 검증 필요. 좌표는 아마존 중부 근사값."
+    },
+    {
+      "id": "2026-12-16-vietnam-world-bank-510m-hai-phong-resilience",
+      "collected_at": "2026-12-17",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "베트남, 세계은행과 5억1천만 달러 이상 기후 차관 협정… 하이퐁 기후회복력 인프라 지원",
+      "title_original": "Vietnam secures over US$510 million in World Bank loans for climate projects",
+      "source": "사이공 해방일보(SGGP)",
+      "url": "https://en.sggp.org.vn/vietnam-secures-over-us510-million-in-world-bank-loans-for-climate-projects-post131697.html",
+      "region": "베트남 하이퐁",
+      "source_countries": [
+        "VN"
+      ],
+      "related_countries": [
+        "VN"
+      ],
+      "lat": 20.86,
+      "lon": 106.68,
+      "summary_ko": "베트남이 세계은행과 5억1천만 달러 이상 규모의 차관 협정에 서명해 하이퐁시 기후회복력 인프라 개발을 지원받게 됐다. 세계은행 이사회가 앞서 승인한 '하이퐁시 회복력 개발 사업'은 교통 연결성, 위생 개선, 도시 침수 저감, 도시 회복력 역량 강화 등 다부문 투자를 담고 있다.",
+      "confidence_note": "원문 미열람(웹 검색 결과 요약 기반). 서명일 12월 16일은 검색 요약 기준이며 기사 게재일은 미확인(null). 세계은행 이사회 승인 보도(VOV·Devdiscourse)에서는 하이퐁 사업 차관이 2억6,010만 달러로 나와 5억1천만 달러는 복수 사업 합산액일 가능성이 있음 — 금액·구성 검증 필요. 좌표는 하이퐁 근사값."
     }
   ]
 }
