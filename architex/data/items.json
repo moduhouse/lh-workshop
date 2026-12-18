@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:02:52+09:00",
+  "last_updated": "2026-12-18T21:02:24+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3281,6 +3281,82 @@
       "lon": 106.68,
       "summary_ko": "베트남이 세계은행과 5억1천만 달러 이상 규모의 차관 협정에 서명해 하이퐁시 기후회복력 인프라 개발을 지원받게 됐다. 세계은행 이사회가 앞서 승인한 '하이퐁시 회복력 개발 사업'은 교통 연결성, 위생 개선, 도시 침수 저감, 도시 회복력 역량 강화 등 다부문 투자를 담고 있다.",
       "confidence_note": "원문 미열람(웹 검색 결과 요약 기반). 서명일 12월 16일은 검색 요약 기준이며 기사 게재일은 미확인(null). 세계은행 이사회 승인 보도(VOV·Devdiscourse)에서는 하이퐁 사업 차관이 2억6,010만 달러로 나와 5억1천만 달러는 복수 사업 합산액일 가능성이 있음 — 금액·구성 검증 필요. 좌표는 하이퐁 근사값."
+    },
+    {
+      "id": "2026-12-17-dar-es-salaam-floods-8-dead",
+      "collected_at": "2026-12-18",
+      "published_date": "2026-12-18",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "탄자니아 다르에스살람 폭우·홍수로 8명 사망… 기상청 \"20일까지 추가 호우\" 경고",
+      "title_original": "Dar es Salaam Grapples With Deadly Floods as More Rain Expected",
+      "source": "The Chanzo",
+      "url": "https://thechanzo.com/2026/12/18/dar-es-salaam-grapples-with-deadly-floods-as-more-rain-expected",
+      "region": "탄자니아 다르에스살람",
+      "source_countries": [
+        "TZ"
+      ],
+      "related_countries": [
+        "TZ"
+      ],
+      "lat": -6.79,
+      "lon": 39.21,
+      "summary_ko": "탄자니아 최대 도시 다르에스살람에서 폭우로 음심바지·은곰베 강이 범람해 키고고·탄달레 등 주거지가 침수되고, 경찰 집계 사망자가 8명으로 늘었다. 다르에스살람–모로고로 간선도로가 일시 통제되고 간선급행버스(UDART) 일부 노선이 운행을 멈췄으며, 탄자니아기상청(TMA)은 20일까지 북부 해안에 추가 호우를 경고했다. 일부 보도는 강한 엘니뇨와 동아프리카 다우(多雨) 경향을 배경으로 꼽았다.",
+      "confidence_note": "원문 미열람(네트워크 제한으로 웹 검색 결과 요약 기반). 사망자 수는 매체별로 5명(지역행정관, 12월 16일 확인)~8명(Garowe Online 인용 경찰)으로 엇갈리며 계속 변동 가능. 게재일은 URL 기준. 엘니뇨 연관성은 보도상 언급이며 귀인 분석 아님. 좌표는 다르에스살람 근사값."
+    },
+    {
+      "id": "2026-12-17-frld-first-83-6m-five-countries-manila",
+      "collected_at": "2026-12-18",
+      "published_date": "2026-12-17",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "유엔 손실과 피해 기금(FRLD), 첫 지원 8,360만 달러 승인… 소말리아·자메이카·바누아투 등 5개국",
+      "title_original": "UN loss and damage fund approves first $83.6M package",
+      "source": "Yeni Şafak(아나돌루 통신 인용)",
+      "url": "https://en.yenisafak.com/world/un-loss-and-damage-fund-approves-first-836m-package-3726840",
+      "region": "필리핀 마닐라",
+      "source_countries": [
+        "TR"
+      ],
+      "related_countries": [
+        "SO",
+        "JM",
+        "VU",
+        "CI",
+        "AM",
+        "PH"
+      ],
+      "lat": 14.6,
+      "lon": 120.98,
+      "summary_ko": "손실과 피해 대응 기금(FRLD) 이사회가 마닐라에서 열린 제10차 회의에서 출범 후 첫 지원 패키지로 약 8,360만 달러를 승인했다. 소말리아(2,000만 달러·기후 이주 가구 직접 지원), 자메이카(2,000만 달러·허리케인 멜리사 이후 상수도 복구), 코트디부아르(1,900만 달러), 바누아투(약 1,820만 달러), 아르메니아(약 640만 달러·홍수 복구)가 대상이다. 시민단체들은 개도국 요청액 약 28억~29억 달러의 3%에도 못 미친다고 지적했고, 이사회 공동의장은 기금이 긴급대응 기금이 아니라고 선을 그었다.",
+      "confidence_note": "원문 미열람(네트워크 제한으로 웹 검색 결과 요약 기반). 승인일은 보도상 '목요일'로만 확인되어 12월 17일(목)로 추정. 총액은 8,360만 달러(감독 수수료 포함 시 약 8,400만 달러)로 매체별 표기 차이, 국가별 금액도 검색 요약 기준이라 FRLD 공식 결정문 대조 필요. 출처국은 게재 매체(튀르키예) 기준이며 FRLD 사무국은 필리핀 마닐라 소재. 좌표는 회의 개최지 마닐라 근사값."
+    },
+    {
+      "id": "2026-12-16-ncomms-land-use-halves-1-5c-overshoot",
+      "collected_at": "2026-12-18",
+      "published_date": "2026-12-16",
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"토지를 탄소 흡수원으로 바꾸면 1.5°C 초과 기간 68년→32년\"… PIK·CI 공동연구, 네이처 커뮤니케이션즈",
+      "title_original": "Turning land from carbon source to sink could halve the duration of overshoot",
+      "source": "포츠담기후영향연구소(PIK) / Nature Communications",
+      "url": "https://www.pik-potsdam.de/en/news/latest-news/turning-land-from-carbon-source-to-sink-could-halve-the-duration-of-overshoot",
+      "region": "글로벌",
+      "source_countries": [
+        "DE"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "국제보전협회(CI)·포츠담기후영향연구소(PIK)·Global Optimism 연구진은 산림·농업·방목지 등 토지이용 전환을 가속하면 야심찬 저배출 시나리오에서 1.5°C 초과(오버슈트) 기간이 68년에서 32년으로 줄고 최고 온난화가 0.06~0.13°C 낮아진다고 네이처 커뮤니케이션즈에 발표했다. 토지 부문은 2035년 이전 순흡수원으로 전환돼 2050년 연 약 60억 톤(CO₂환산)을 흡수할 수 있지만, 대폭 감축과 탄소제거를 더해도 1,580억 톤의 격차가 남는다. 연구진은 토지 해법이 화석연료 감축의 대체재가 아닌 보완재라고 강조했다.",
+      "confidence_note": "원문 미열람(네트워크 제한으로 웹 검색 결과 요약 기반). 논문 게재일 12월 16일·DOI(10.1038/s41467-026-79964-x)는 검색 요약 기준으로 확인 필요. 결과는 정책·토지이용·생태계 반응에 관한 모델 가정에 의존. 출처국은 보도자료를 낸 PIK(독일) 기준(공동저자 CI는 미국)."
     }
   ]
 }
