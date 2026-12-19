@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:02:24+09:00",
+  "last_updated": "2026-12-19T21:02:24+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3357,6 +3357,77 @@
       "lon": null,
       "summary_ko": "국제보전협회(CI)·포츠담기후영향연구소(PIK)·Global Optimism 연구진은 산림·농업·방목지 등 토지이용 전환을 가속하면 야심찬 저배출 시나리오에서 1.5°C 초과(오버슈트) 기간이 68년에서 32년으로 줄고 최고 온난화가 0.06~0.13°C 낮아진다고 네이처 커뮤니케이션즈에 발표했다. 토지 부문은 2035년 이전 순흡수원으로 전환돼 2050년 연 약 60억 톤(CO₂환산)을 흡수할 수 있지만, 대폭 감축과 탄소제거를 더해도 1,580억 톤의 격차가 남는다. 연구진은 토지 해법이 화석연료 감축의 대체재가 아닌 보완재라고 강조했다.",
       "confidence_note": "원문 미열람(네트워크 제한으로 웹 검색 결과 요약 기반). 논문 게재일 12월 16일·DOI(10.1038/s41467-026-79964-x)는 검색 요약 기준으로 확인 필요. 결과는 정책·토지이용·생태계 반응에 관한 모델 가정에 의존. 출처국은 보도자료를 낸 PIK(독일) 기준(공동저자 CI는 미국)."
+    },
+    {
+      "id": "2026-12-16-peru-huancavelica-ascension-landslide-13-dead",
+      "collected_at": "2026-12-19",
+      "published_date": "2026-12-17",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "페루 안데스 우안카벨리카서 폭우 뒤 산사태… 최소 13명 사망·4명 실종",
+      "title_original": "Landslide in Peru's Andean region kills at least 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13",
+      "region": "페루 우안카벨리카",
+      "source_countries": [
+        "QA"
+      ],
+      "related_countries": [
+        "PE"
+      ],
+      "lat": -12.79,
+      "lon": -74.97,
+      "summary_ko": "12월 16일 저녁 페루 우안카벨리카주 아센시온 지구에서 폭우 뒤 아파리나쿠 언덕 사면이 무너져 주택가를 덮쳤다. 페루 국가민방위청(INDECI) 집계로 최소 13명이 숨지고 12명이 다쳤으며 4명이 실종됐고, 주택 23채가 파괴됐다. 페루는 엘니뇨성 강우로 전국 비상사태가 선포된 상태다.",
+      "confidence_note": "원문 미열람(웹 검색 결과 요약 기반). 피해 집계는 12월 17일 기준으로 이후 변동 가능(초기 보도는 사망 6명). 지역 당국자는 언덕의 파손된 수도관을 원인으로 지목했으나 원인은 조사 중이며, 엘니뇨·기후변화와의 직접 연관은 확인되지 않음."
+    },
+    {
+      "id": "2026-12-17-mykolaiv-climate-adaptation-plan-approved",
+      "collected_at": "2026-12-19",
+      "published_date": "2026-12-17",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "우크라이나 미콜라이우 시의회, 기후변화 적응계획 승인… 폭염·물 부족 최우선",
+      "title_original": "On paper, it's already cooler: Mykolaiv approves climate change adaptation plan",
+      "source": "Новости Николаева (korabelov.info)",
+      "url": "https://korabelov.info/en/2026/12/647528/on-paper-it-s-already-cooler-mykolaiv-approves-climate-change-adaptation-plan/",
+      "region": "우크라이나 미콜라이우",
+      "source_countries": [
+        "UA"
+      ],
+      "related_countries": [
+        "UA"
+      ],
+      "lat": 46.97,
+      "lon": 32.0,
+      "summary_ko": "우크라이나 남부 미콜라이우 시의회가 12월 17일 회의에서 도시 기후변화 적응계획을 채택했다. 남부 입지 특성상 폭염과 물 부족을 우선 과제로 다루며, 매체는 계획 이행을 위한 재원 확보가 다음 과제라고 짚었다.",
+      "confidence_note": "지역 매체 단일 출처로 계획의 세부 내용·예산은 다른 출처로 교차 확인하지 못함. 원문 미열람(웹 검색 결과 요약 기반)."
+    },
+    {
+      "id": "2026-12-17-carbon-brief-catastrophic-coral-bleaching-forecast",
+      "collected_at": "2026-12-19",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general",
+        "disaster"
+      ],
+      "title_ko": "\"향후 6개월 '파국적' 대규모 산호 백화\"… 인도양·대보초·산호삼각지대 약 75% 심각 위험 예측",
+      "title_original": "Climate change will drive 'catastrophic' mass coral bleaching over next six months",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "Climate Risk Lab과 바르셀로나 슈퍼컴퓨팅센터의 예측에 따르면 2026년 12월~2027년 5월 인도양·그레이트배리어리프·산호삼각지대 산호초의 약 75%가 '심각한' 백화 위험에 놓인다. 이는 2015~16년, 2023~24년 엘니뇨 때보다 큰 비율이며, 인위적 온난화가 없었다면 심각 위험 비율은 26%에 그쳤을 것이라고 분석했다. 연구진은 엘니뇨보다 기후변화가 주된 원인이라고 강조했다.",
+      "confidence_note": "정확한 게시일 미확인(관련 외신 보도는 12월 17일, Carbon Brief 페이지 수정일 12월 18일로 검색됨) → published_date null. 동료심사 학술지 미게재 예측 결과이며, 수치(약 75%·77%)는 보도마다 약간 다름. 원문 미열람(웹 검색 결과 요약 기반)."
     }
   ]
 }
