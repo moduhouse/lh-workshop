@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T21:02:24+09:00",
+  "last_updated": "2026-12-20T21:02:11+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3428,6 +3428,78 @@
       "lon": null,
       "summary_ko": "Climate Risk Lab과 바르셀로나 슈퍼컴퓨팅센터의 예측에 따르면 2026년 12월~2027년 5월 인도양·그레이트배리어리프·산호삼각지대 산호초의 약 75%가 '심각한' 백화 위험에 놓인다. 이는 2015~16년, 2023~24년 엘니뇨 때보다 큰 비율이며, 인위적 온난화가 없었다면 심각 위험 비율은 26%에 그쳤을 것이라고 분석했다. 연구진은 엘니뇨보다 기후변화가 주된 원인이라고 강조했다.",
       "confidence_note": "정확한 게시일 미확인(관련 외신 보도는 12월 17일, Carbon Brief 페이지 수정일 12월 18일로 검색됨) → published_date null. 동료심사 학술지 미게재 예측 결과이며, 수치(약 75%·77%)는 보도마다 약간 다름. 원문 미열람(웹 검색 결과 요약 기반)."
+    },
+    {
+      "id": "2026-12-18-ecuador-manta-san-vicente-floods-11-dead",
+      "collected_at": "2026-12-20",
+      "published_date": "2026-12-19",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "엘니뇨 폭우에 에콰도르 마나비 해안 홍수… 최소 11명 사망·12명 실종",
+      "title_original": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
+      "region": "에콰도르 마나비주(만타·산비센테)",
+      "source_countries": [
+        "QA"
+      ],
+      "related_countries": [
+        "EC",
+        "PE"
+      ],
+      "lat": -0.95,
+      "lon": -80.72,
+      "summary_ko": "12월 18일(금) 에콰도르 서부 해안 도시 산비센테와 만타에 집중호우로 인한 홍수가 발생해 최소 11명이 숨지고 12명이 실종됐다. 에콰도르 국가위험관리청은 잠정 집계라고 밝혔으며, 노보아 대통령은 앞서 국가비상사태를 선포했다. 8월 29일 이후 에콰도르 내 엘니뇨 관련 사망자는 74명이며, 같은 날 페루 우앙카벨리카 산사태 사망자도 21명으로 늘었다.",
+      "confidence_note": "원문 직접 열람 불가(네트워크 제한) — 웹 검색 결과 요약 기반. 사망·실종자 수는 매체별로 상이(다른 보도는 사망 12명·실종 17명)하며 잠정치. 좌표는 만타 인근 근사값. 페루 산사태 21명은 기존 수록 항목(13명)의 후속 수치."
+    },
+    {
+      "id": "2026-12-18-carbon-brief-debriefed-g20-no-climate",
+      "collected_at": "2026-12-20",
+      "published_date": "2026-12-18",
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "18년 만에 기후 논의 빠진 G20… 美 마이애미 정상회의 결과문서에 '기후' 언급 없어",
+      "title_original": "DeBriefed 18 December 2026: Targets scrapped | Guterres departs | 'Useless' G20 meeting",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/debriefed-18-december-2026-targets-scrapped-guterres-departs-useless-g20-meeting",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "Carbon Brief 주간 뉴스레터는 미국이 이번 주 마이애미에서 주최한 G20 정상회의가 18년 만에 처음으로 기후변화 논의 없이 진행됐고 결과문서에도 기후 언급이 없었다고 전했다. 이 밖에 영국의 탄소포집(CCS) 후퇴에 따른 법정 감축목표 달성 우려, 석탄화학 부문 생산 저조로 인한 중국의 코로나 이후 최대 배출 감소, IEA 'Coal 2026' 보고서의 2026년 석탄 수요 사상 최대 전망 등을 다뤘다.",
+      "confidence_note": "뉴스레터(2차 정리) 성격이며 원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 헤드라인의 '목표 폐기(Targets scrapped)'·'구테흐스 퇴임' 세부 내용은 확인하지 못해 요약에서 제외."
+    },
+    {
+      "id": "2026-12-16-hong-kong-gei-wai-smart-wetlands-flooding",
+      "collected_at": "2026-12-20",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "홍콩 전통 새우양식 연못 '게이와이', 스마트 습지로 변신… 태풍 폭풍해일 완충지대 역할",
+      "title_original": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+      "source": "Eco-Business",
+      "url": "https://www.eco-business.com/news/traditional-shrimp-ponds-become-smart-wetlands-to-curb-hong-kong-flooding",
+      "region": "홍콩 마이포 자연보호구",
+      "source_countries": [
+        "SG"
+      ],
+      "related_countries": [
+        "HK"
+      ],
+      "lat": 22.49,
+      "lon": 114.04,
+      "summary_ko": "홍콩 마이포 자연보호구의 전통 새우양식 연못(게이와이)이 IoT 센서와 원격 수문을 갖춘 '스마트 습지'로 개조돼 홍수 완충지 역할을 하고 있다. 2025년 9월 슈퍼태풍 라가사 때 미리 물을 빼둔 연못이 폭풍해일 바닷물을 흡수해 인근 5,000여 가구 침수를 막았다고 한다. WWF의 스마트 습지 사업은 홍콩천문대 예보와 연동한 수문 자동 조절을 목표로 2029년 완공 예정이다.",
+      "confidence_note": "정확한 게시일 미확인(뉴스 집계 사이트에 12월 16일자로 표시) → published_date null. 원문 직접 열람 불가 — 웹 검색 결과 요약 기반이며 사업 수치(센서 100여 개, 5,000여 가구)는 WWF·정부 1차 자료로 검증되지 않음. 원 매체가 다른 통신사 기사 재게재일 가능성 있음."
     }
   ]
 }
