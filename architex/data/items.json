@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:02:11+09:00",
+  "last_updated": "2026-12-21T21:02:48+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3500,6 +3500,78 @@
       "lon": 114.04,
       "summary_ko": "홍콩 마이포 자연보호구의 전통 새우양식 연못(게이와이)이 IoT 센서와 원격 수문을 갖춘 '스마트 습지'로 개조돼 홍수 완충지 역할을 하고 있다. 2025년 9월 슈퍼태풍 라가사 때 미리 물을 빼둔 연못이 폭풍해일 바닷물을 흡수해 인근 5,000여 가구 침수를 막았다고 한다. WWF의 스마트 습지 사업은 홍콩천문대 예보와 연동한 수문 자동 조절을 목표로 2029년 완공 예정이다.",
       "confidence_note": "정확한 게시일 미확인(뉴스 집계 사이트에 12월 16일자로 표시) → published_date null. 원문 직접 열람 불가 — 웹 검색 결과 요약 기반이며 사업 수치(센서 100여 개, 5,000여 가구)는 WWF·정부 1차 자료로 검증되지 않음. 원 매체가 다른 통신사 기사 재게재일 가능성 있음."
+    },
+    {
+      "id": "2026-12-15-bom-csiro-state-of-the-climate-2026",
+      "collected_at": "2026-12-21",
+      "published_date": "2026-12-15",
+      "type": "data_update",
+      "topics": [
+        "climate_general",
+        "disaster"
+      ],
+      "title_ko": "호주 기상청·CSIRO '기후현황 2026' 발표… 1910년 이후 1.59℃ 상승, 산불기상일·가뭄 위험 증가",
+      "title_original": "State of the Climate 2026 report",
+      "source": "Bureau of Meteorology (BoM) · CSIRO",
+      "url": "https://www.bom.gov.au/news-and-media/state-of-the-climate-2026-report",
+      "region": "호주",
+      "source_countries": [
+        "AU"
+      ],
+      "related_countries": [
+        "AU"
+      ],
+      "lat": -25.3,
+      "lon": 133.8,
+      "summary_ko": "호주 기상청(BoM)과 CSIRO가 격년 발간하는 9번째 '기후현황(State of the Climate) 2026' 보고서를 12월 15일 공개했다. 호주 지표 기온은 전국 관측이 시작된 1910년 이후 1.59±0.23℃ 올랐고, 남서부의 4~10월 강수량은 1970년 이후 약 16% 줄었다. 보고서는 극한 고온·가뭄·홍수와 극단적 산불기상일 증가, 산불 시즌 장기화를 경고했다.",
+      "confidence_note": "발표일(12/15)은 수집 시점보다 6일 앞서 '최근 1~2일' 범위를 벗어나지만 금주 미수록 주요 보고서라 수록. 원문 직접 열람 불가(네트워크 제한) — 웹 검색 결과의 BoM 페이지·언론 보도 요약 기반. 일부 매체는 1.59℃를 '육지 기온'으로 표현해 BoM 원문 표현('surface air temperature')과 차이가 있음."
+    },
+    {
+      "id": "2026-12-20-landfall-tropical-cyclones-weak-storms-linger",
+      "collected_at": "2026-12-21",
+      "published_date": "2026-12-20",
+      "type": "paper",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "강한 열대저기압은 상륙 후 더 빨리 약화, 약한 폭풍은 내륙에 더 오래 머문다… 885개 상륙 사례 분석",
+      "title_original": "Weaker tropical storms are lingering longer after they come ashore",
+      "source": "Earth.com (텍사스대 오스틴 연구진, Nature Communications 논문 소개)",
+      "url": "https://earth.com/earth-science/weaker-tropical-storms-are-lingering-longer-after-they-come-ashore",
+      "region": "글로벌",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "미국 텍사스대 오스틴 연구진이 1979~2024년 전 세계에서 상륙한 열대저기압 885개를 분석한 결과, 강한 폭풍은 과거보다 상륙 후 빠르게 약화되는 반면 약한 폭풍은 내륙에서 약화 속도가 느려져 기준 수준까지 약 14.5% 더 오래 걸린 것으로 나타났다. 연구진은 열대저기압을 하나의 집단으로 묶어 분석하면 이런 상반된 반응이 가려진다고 지적했다. 약한 폭풍의 내륙 체류 장기화는 내륙 호우·홍수 위험 평가에 시사점이 있다.",
+      "confidence_note": "원문·논문 직접 열람 불가 — 웹 검색 결과 요약 기반. Earth.com 기사 날짜(12/20)는 검색 메타데이터 기준이며, Nature Communications 논문 게재일과 정확한 논문 제목은 미확인(EurekAlert 보도자료 존재). 14.5% 수치의 정확한 정의(어떤 감쇠 기준까지의 시간인지) 검증 필요."
+    },
+    {
+      "id": "2026-12-16-mozambique-undp-gcf-nap-2-5m",
+      "collected_at": "2026-12-21",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "모잠비크, GCF 재원 250만 달러 규모 국가적응계획(NAP) 강화 사업 착수… 농업·어업·연안 등 부문별 적응계획 수립",
+      "title_original": "Mozambique begins implementation of US$2.5 Million initiative to strengthen National Adaptation Planning and climate finance mobilization",
+      "source": "UNDP 모잠비크",
+      "url": "https://www.undp.org/mozambique/press-releases/mozambique-begins-implementation-us25-million-initiative-strengthen-national-adaptation-planning-and-climate-finance",
+      "region": "모잠비크 마푸투",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "MZ"
+      ],
+      "lat": -25.97,
+      "lon": 32.57,
+      "summary_ko": "모잠비크 정부와 UNDP가 녹색기후기금(GCF) 재원으로 4년간 약 250만 달러 규모의 국가적응계획(NAP) 수립·기후재원 동원 역량 강화 사업에 착수했다. 첫해에는 농업, 어업·연안, 상하수도, 인프라 등 부문별 적응계획 마련에 집중할 예정이다. 모잠비크는 2023년 NAP를 채택했으며, 이번 사업은 지역적응계획(LAP)과 사업 파이프라인 개발까지 연계하는 것을 목표로 한다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 요약 기반. 검색 요약상 12월 16일 착수로 보이나 보도자료 게시일 미확인 → published_date null. GCF 사업 페이지에는 승인액 US$2,307,776(2025년 6월 승인, 2026~2029)·수행기관 농업환경수산부로 표기돼 '250만 달러'·UNDP 역할과 차이가 있어 동일 사업 여부 검증 필요. 출처국은 UNDP 본부(뉴욕) 기준 US."
     }
   ]
 }
