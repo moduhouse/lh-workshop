@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:02:48+09:00",
+  "last_updated": "2026-12-22T21:02:04+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3572,6 +3572,100 @@
       "lon": 32.57,
       "summary_ko": "모잠비크 정부와 UNDP가 녹색기후기금(GCF) 재원으로 4년간 약 250만 달러 규모의 국가적응계획(NAP) 수립·기후재원 동원 역량 강화 사업에 착수했다. 첫해에는 농업, 어업·연안, 상하수도, 인프라 등 부문별 적응계획 마련에 집중할 예정이다. 모잠비크는 2023년 NAP를 채택했으며, 이번 사업은 지역적응계획(LAP)과 사업 파이프라인 개발까지 연계하는 것을 목표로 한다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 요약 기반. 검색 요약상 12월 16일 착수로 보이나 보도자료 게시일 미확인 → published_date null. GCF 사업 페이지에는 승인액 US$2,307,776(2025년 6월 승인, 2026~2029)·수행기관 농업환경수산부로 표기돼 '250만 달러'·UNDP 역할과 차이가 있어 동일 사업 여부 검증 필요. 출처국은 UNDP 본부(뉴욕) 기준 US."
+    },
+    {
+      "id": "2026-12-21-ecuador-el-nino-death-toll-85",
+      "collected_at": "2026-12-22",
+      "published_date": "2026-12-21",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "에콰도르 엘니뇨 호우 사망자 85명으로 늘어… 산비센테 토사류 희생자 19명, \"1~2월 더 강한 비\" 경고",
+      "title_original": "Ecuador suma 85 fallecidos por fenómeno El Niño y advierte que las lluvias más intensas llegarían en enero y febrero",
+      "source": "La República (페루)",
+      "url": "https://larepublica.pe/mundo/2026/12/21/ecuador-suma-85-fallecidos-por-fenomeno-el-nino-y-advierte-que-las-lluvias-mas-intensas-llegarian-en-enero-y-febrero-763203",
+      "region": "에콰도르 마나비주 산비센테",
+      "source_countries": [
+        "PE"
+      ],
+      "related_countries": [
+        "EC"
+      ],
+      "lat": -0.59,
+      "lon": -80.41,
+      "summary_ko": "엘니뇨에 따른 호우로 에콰도르 전국 사망자가 12월 20일 기준 85명, 실종자가 4명으로 집계됐다. 18일 마나비주 산비센테를 덮친 토사류의 사망자가 19명으로 늘어난 영향이 크며, 이 지역은 5일에도 토사류 피해를 입었다. 가장 강한 비는 내년 1~2월에 올 수 있다는 경고가 나왔다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 12/13(60명)·12/19(산비센테·만타 11명) 기수록 항목의 후속 집계. 전국 사망자는 보고 시점에 따라 74·75·84·85명으로 엇갈리며, 20일 기준 85명·실종 4명과 산비센테 19명은 Extra·El Comercio 등 현지 매체 검색 요약으로 교차 확인했다. 재난관리청(SNGR) 원보고서는 미확인. 좌표는 산비센테 근사값."
+    },
+    {
+      "id": "2026-12-18-fsm-first-nap-validation-workshop",
+      "collected_at": "2026-12-22",
+      "published_date": "2026-12-18",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "미크로네시아연방, 첫 국가적응계획(NAP) 확정 눈앞… \"기존 방식으로는 더 이상 안 된다\"",
+      "title_original": "Business as usual approach to adapt to climate change 'no longer works'",
+      "source": "PINA (태평양제도뉴스협회)",
+      "url": "https://pina.com.fj/2026/12/18/business-as-usual-approach-to-adapt-to-climate-change-no-longer-works-fsm/",
+      "region": "미크로네시아연방 팔리키르",
+      "source_countries": [
+        "FJ"
+      ],
+      "related_countries": [
+        "FM"
+      ],
+      "lat": 6.92,
+      "lon": 158.16,
+      "summary_ko": "미크로네시아연방이 12월 9~10일 폰페이주 팔리키르에서 첫 국가적응계획(NAP) 검증 워크숍을 열고 계획 구조와 우선 투자 패키지, 성과 측정·재원 조달 방안을 논의했다. 추크·코스라에·폰페이·야프 4개 주의 공동행동계획(JSAP)도 함께 갱신되고 있으며, 전국 워크숍에 앞서 주별 검증 회의가 열렸다. 사업은 녹색기후기금(GCF)의 지원을 받았다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. NAP는 아직 최종 확정 전이며 확정 시점은 미확인. 제목의 인용은 기사 제목을 옮긴 것으로 발언 전문은 확인하지 못했다. 출처국은 PINA 도메인(피지) 기준 FJ."
+    },
+    {
+      "id": "2026-12-17-iea-coal-2026-record-8-9bt",
+      "collected_at": "2026-12-22",
+      "published_date": "2026-12-17",
+      "type": "data_update",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "IEA \"올해 세계 석탄 수요 89억 톤으로 사상 최대\"… 호르무즈발 가스값 급등에 석탄발전 회귀",
+      "title_original": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+      "source": "IEA (국제에너지기구)",
+      "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+      "region": "글로벌",
+      "source_countries": [
+        "FR"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "국제에너지기구(IEA)가 연례 보고서 '석탄 2026'에서 올해 세계 석탄 수요가 소폭 늘어 사상 최대인 약 89억 톤에 이를 것으로 추정했다. 호르무즈 해협 위기로 천연가스 가격이 오르자 가스 수입국들이 석탄발전을 늘린 결과다. 수요는 이후 정체를 거쳐 감소하며, LNG 가격이 2028년 초까지 분쟁 이전 수준으로 돌아가면 2031년 86억4천만 톤으로 줄어들 수 있다고 전망했다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 발표일(12/17)과 증가율(약 0.7%)은 언론 보도 검색 요약 기준. 2031년 수치는 LNG 가격 정상화를 전제로 한 조건부 전망이다."
+    },
+    {
+      "id": "2026-12-18-us-court-restore-7bn-doe-clean-energy-grants",
+      "collected_at": "2026-12-22",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "미 연방법원, 취소된 에너지부 보조금 70억 달러 이상 복원 명령… \"정치적 이유의 취소는 위헌\"",
+      "title_original": "Judge orders Trump administration to restore $7 billion-plus in energy grants",
+      "source": "San Joaquin Valley Sun",
+      "url": "https://sjvsun.com/u-s/judge-orders-trump-administration-to-restore-7-billion-plus-in-energy-grants/",
+      "region": "미국 샌프란시스코",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 37.77,
+      "lon": -122.42,
+      "summary_ko": "미국 캘리포니아 북부 연방지방법원의 리타 린 판사가 12월 18일 에너지부에 총 70억 달러가 넘는 보조금 284건을 복원하라고 명령했다. 법원은 수혜자가 속한 주의 정치 성향을 이유로 한 취소가 헌법상 평등보호 조항에 어긋난다고 판단했다. 대상에는 직접공기포집과 저비용 수소 기술 사업 등이 포함되며, 에너지부는 판결이 잘못됐다며 항소를 검토하고 있다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 판결일(12/18)은 복수 매체 검색 요약 기준이며, 해당 기사 게시일은 미확인 → published_date null. 판결문 원문은 미확인이고 항소 시 결과가 바뀔 수 있다. 좌표는 법원 소재지(샌프란시스코) 근사값."
     }
   ]
 }
