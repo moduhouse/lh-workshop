@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T21:02:04+09:00",
+  "last_updated": "2026-12-23T21:02:14+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3666,6 +3666,99 @@
       "lon": -122.42,
       "summary_ko": "미국 캘리포니아 북부 연방지방법원의 리타 린 판사가 12월 18일 에너지부에 총 70억 달러가 넘는 보조금 284건을 복원하라고 명령했다. 법원은 수혜자가 속한 주의 정치 성향을 이유로 한 취소가 헌법상 평등보호 조항에 어긋난다고 판단했다. 대상에는 직접공기포집과 저비용 수소 기술 사업 등이 포함되며, 에너지부는 판결이 잘못됐다며 항소를 검토하고 있다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 판결일(12/18)은 복수 매체 검색 요약 기준이며, 해당 기사 게시일은 미확인 → published_date null. 판결문 원문은 미확인이고 항소 시 결과가 바뀔 수 있다. 좌표는 법원 소재지(샌프란시스코) 근사값."
+    },
+    {
+      "id": "2026-12-22-peru-san-gaban-landslide",
+      "collected_at": "2026-12-23",
+      "published_date": "2026-12-22",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "페루 남부 푸노 산가반서 산사태가 버스·차량 덮쳐 최소 23명 사망… 현지에선 32명 집계도",
+      "title_original": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+      "region": "페루 푸노주 산가반",
+      "source_countries": [
+        "QA"
+      ],
+      "related_countries": [
+        "PE"
+      ],
+      "lat": -13.44,
+      "lon": -70.4,
+      "summary_ko": "12월 21일 밤 페루 남부 푸노주 산가반의 남부 대양간고속도로에서 폭우로 산사태가 발생해 버스 등 차량이 휩쓸리면서 최소 23명이 숨지고 약 100명이 다쳤다. 이후 현지 언론은 사망자가 32명으로 늘었다고 전했으며, 실종자 수색이 이어지고 있다. 엘니뇨와 관련된 폭우 속에 우안카벨리카 산사태에 이어 약 일주일 새 두 번째로 발생한 대형 산사태다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 사망자 수는 집계 주체·시점에 따라 23명(정부 초기 발표), 28명(산가반 지자체), 32명(현지 언론)으로 엇갈리며 변동 가능. 부상자 수도 매체별로 차이가 있다. 좌표는 산가반 일대 근사값."
+    },
+    {
+      "id": "2026-12-22-ncc-forest-canopy-understory-warming-europe",
+      "collected_at": "2026-12-23",
+      "published_date": "2026-12-22",
+      "type": "paper",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "\"훼손되지 않은 숲, 숲속 온난화 속도 37% 늦춘다\"… 유럽 40년 분석, 네이처 기후변화",
+      "title_original": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/articles/s41558-026-02824-5",
+      "region": "유럽",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": 50.0,
+      "lon": 10.0,
+      "summary_ko": "유럽 전역의 여름 기온 시계열 4,376개와 과거 수관 피복 변화를 기계학습으로 결합해 1984~2023년 숲속 미기후를 재구성한 연구다. 수관 아래 여름 기온은 10년에 0.32℃ 올라 숲 밖 대기 기온(0.51℃)보다 상승 속도가 약 37% 느렸다. 연구진은 산림 교란이 일어나면 이런 완충 효과가 급격히 사라질 수 있다고 밝혔다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 초록 수준의 정보만 확인했고 본문은 미확인. URL은 검색으로 확인한 DOI(10.1038/s41558-026-02824-5)를 바탕으로 구성했다. 출처국은 학술지 소재국(영국) 기준이며, 좌표는 유럽 중심부 근사값."
+    },
+    {
+      "id": "2026-12-19-jamaica-100m-climate-finance-2026",
+      "collected_at": "2026-12-23",
+      "published_date": "2026-12-19",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "자메이카 \"올해 국제 기후재원 1억 달러 이상 확보\"… 농민 70만 명 기후회복력 사업 포함",
+      "title_original": "Gov’t Mobilises Over US$100M In 2026 Climate Financing",
+      "source": "Jamaica Information Service (자메이카 정부 공보처)",
+      "url": "https://jis.gov.jm/govt-mobilises-over-us100m-in-2026-climate-financing/",
+      "region": "자메이카",
+      "source_countries": [
+        "JM"
+      ],
+      "related_countries": [
+        "JM"
+      ],
+      "lat": 18.0,
+      "lon": -76.8,
+      "summary_ko": "자메이카 정부가 2026년 한 해 1억 달러가 넘는 국제 기후재원을 확보했다고 매슈 사무다 장관이 12월 18일 브리핑에서 밝혔다. 여기에는 중부 6개 교구의 취약 농민 약 70만 명을 5년간 지원하는 5천만 달러 규모의 '어댑트 자메이카' 사업이 포함된다. 장관은 녹색기후기금(GCF) 무상지원 4,200만 달러 이상이 배정된 별도 사업 CABRIC도 소개했다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 정부 자체 발표 수치로 독립 검증은 확인되지 않았다. CABRIC 지원액이 총액 1억 달러에 포함되는지는 불분명하다. 좌표는 수도 킹스턴 근사값."
+    },
+    {
+      "id": "2026-12-08-arctic-report-card-2026",
+      "collected_at": "2026-12-23",
+      "published_date": "2026-12-08",
+      "type": "data_update",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "'북극 성적표 2026' 공개… 3월 해빙 최대면적 위성관측 사상 최저, 그린란드 빙상 30년 연속 감소",
+      "title_original": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic",
+      "source": "AGU (미국지구물리학회)",
+      "url": "https://news.agu.org/press-release/the-arctic-is-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic/",
+      "region": "북극",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "12월 8일 공개된 연례 '북극 성적표'에 따르면 2026년은 1900년 이후 북극에서 여섯 번째로 더운 해였고, 3월 해빙 최대면적은 위성관측 사상 가장 작았다. 그린란드 빙상은 30년 연속 질량이 줄었으며, 툰드라 녹색도는 역대 최고를 기록했다. 올해 보고서는 미 해양대기청(NOAA)의 지원이 중단된 뒤 과학자들이 미국지구물리학회의 지원을 받아 펴냈다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 12월 8일 발표 자료로 최근 1~2일 내 소식은 아니며, 기존 목록에 없어 뒤늦게 수록했다. 수치는 언론 보도 및 검색 요약 기준으로 보고서 원문은 미확인. 북극 전역 대상이라 좌표는 null."
     }
   ]
 }
