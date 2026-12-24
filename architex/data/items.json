@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T21:02:14+09:00",
+  "last_updated": "2026-12-24T21:02:21+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3759,6 +3759,104 @@
       "lon": null,
       "summary_ko": "12월 8일 공개된 연례 '북극 성적표'에 따르면 2026년은 1900년 이후 북극에서 여섯 번째로 더운 해였고, 3월 해빙 최대면적은 위성관측 사상 가장 작았다. 그린란드 빙상은 30년 연속 질량이 줄었으며, 툰드라 녹색도는 역대 최고를 기록했다. 올해 보고서는 미 해양대기청(NOAA)의 지원이 중단된 뒤 과학자들이 미국지구물리학회의 지원을 받아 펴냈다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 12월 8일 발표 자료로 최근 1~2일 내 소식은 아니며, 기존 목록에 없어 뒤늦게 수록했다. 수치는 언론 보도 및 검색 요약 기준으로 보고서 원문은 미확인. 북극 전역 대상이라 좌표는 null."
+    },
+    {
+      "id": "2026-12-23-us-christmas-storm-evadale-tornado",
+      "collected_at": "2026-12-24",
+      "published_date": "2026-12-23",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "美 35개 주 덮친 크리스마스 폭풍… 텍사스 토네이도로 1명 사망, 앨라배마 남부 돌발홍수 비상",
+      "title_original": "Storm snarls Christmas travel with blizzard, tornadoes",
+      "source": "The Weather Channel (weather.com)",
+      "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates",
+      "region": "미국 텍사스·앨라배마",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 30.3,
+      "lon": -94.1,
+      "summary_ko": "크리스마스 연휴를 앞두고 35개 이상 주에 눈보라와 폭우, 토네이도를 몰고 온 폭풍으로 텍사스주 재스퍼카운티 에바데일에서 1명이 숨지고 7명이 다쳤다. 미 국립기상청은 이 토네이도를 EF-3 등급으로 잠정 평가했다. 앨라배마 남부에는 24시간 동안 1피트(약 30cm)가 넘는 비가 내려 휴스턴카운티 주민 9만2천여 명에게 돌발홍수 비상경보가 내려졌고, 중서부에서는 주간고속도로가 폐쇄됐다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 진행 중인 사건으로 수치가 바뀔 수 있으며, 일부 수치는 폭스웨더 등 다른 매체 보도 기준이다. 같은 날 텍사스 러레이도 인근 공사 중 창고 붕괴로 3명이 숨져 폭풍 사망자를 4명으로 집계한 보도도 있으나, 붕괴 원인은 조사 중이어서 합산하지 않았다. 좌표는 에바데일 근사값."
+    },
+    {
+      "id": "2026-12-21-ncomms-record-heat-year-ahead-prediction",
+      "collected_at": "2026-12-24",
+      "published_date": "2026-12-21",
+      "type": "paper",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "\"기록적 폭염, 최대 1년 전 예측 가능\"… 열대 일부 지역서 확인, 2027년 기록 경신 속출 전망",
+      "title_original": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80888-9",
+      "region": "글로벌",
+      "source_countries": [
+        "GB",
+        "ES"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "바르셀로나 슈퍼컴퓨팅센터(BSC) 연구진 등이 관측값으로 초기화한 기후예측을 쓰면 관측 기록을 깨는 극한고온이 나타날 해를 최대 1년 앞서 예측할 수 있다고 발표했다. 예측력은 남미 북부, 아프리카 서부, 동남아 대륙부 등 주로 열대 지역에서 확인됐으며, 기록 경신은 엘니뇨 해에 몰리는 경향을 보였다. 연구진은 현재 진행 중인 엘니뇨를 고려할 때 2027년 세계 여러 지역에서 기온 기록이 깨질 수 있다고 봤다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 예측력은 일부 열대 지역에 한정되며 전 지구에 적용되는 결과가 아니다. 출처국은 학술지 소재국(영국)과 주도 기관 소재국(스페인) 기준. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-22-npj-us-tornado-midcentury-30pct",
+      "collected_at": "2026-12-24",
+      "published_date": "2026-12-22",
+      "type": "paper",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "\"고배출 시 21세기 중반 미국 토네이도 약 30% 증가\"… 남동부 봄철 증가폭 최대",
+      "title_original": "Regional increases in tornadic activity through midcentury due to global warming",
+      "source": "npj Natural Hazards",
+      "url": "https://www.nature.com/articles/s44304-026-00303-7",
+      "region": "미국 남동부",
+      "source_countries": [
+        "GB",
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 33.0,
+      "lon": -86.8,
+      "summary_ko": "미 일리노이대 어배너-섐페인 연구진이 고해상도 기후 모의로 분석한 결과, 고배출 시나리오에서 2040~2059년 미국의 토네이도 발생이 1995~2014년보다 평균 약 30% 늘고 일부 지역은 최대 50% 증가할 것으로 전망됐다. 증가폭은 남동부, 특히 봄철에 가장 컸다. 계절적 정점도 1~2주 앞당겨질 수 있다고 연구진은 밝혔다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 토네이도를 직접 모의한 것이 아니라 폭풍 대리지표로 추정한 결과이며, 고배출 시나리오 전제의 전망치다. 대학 발표에 따르면 보험중개사 에이온(Aon)이 연구비를 지원하고 공동 참여했다. 좌표는 미국 남동부 근사값."
+    },
+    {
+      "id": "2026-12-23-push-pull-maize-kenya-climate-resilience",
+      "collected_at": "2026-12-24",
+      "published_date": null,
+      "type": "paper",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "케냐 '푸시-풀' 섞어짓기, 기온 오르고 비 들쭉날쭉해도 옥수수 수확 지켰다… 농가 642곳 12년 분석",
+      "title_original": "Smart plant combinations could make farming more resilient to climate change",
+      "source": "Phys.org (Agriculture, Ecosystems & Environment 게재 논문 소개)",
+      "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+      "region": "케냐 서부",
+      "source_countries": [
+        "SE"
+      ],
+      "related_countries": [
+        "KE"
+      ],
+      "lat": 0.3,
+      "lon": 34.5,
+      "summary_ko": "국제곤충생리생태센터(ICIPE)가 케냐 서부 농가 642곳에서 12년간 모은 자료를 스웨덴 농업과학대 등 연구진이 분석한 결과, 동반식물로 해충을 쫓고 유인하는 '푸시-풀' 농법 밭의 옥수수 수확량은 헥타르당 평균 약 4.6톤으로 비교 밭(약 2.1톤)의 두 배를 웃돌았다. 장우기에 기온이 오르면 비교 밭의 수확은 줄었지만 푸시-풀 밭은 유지됐다. 단우기에 비가 매우 적거나 많을 때도 약 두 배의 수확을 냈다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 2026년 12월 기사이나 정확한 게재일은 확인하지 못했다(12월 23일경 추정). 자료는 2005~2016년 케냐 서부에 한정돼 다른 지역에 그대로 적용하기 어렵고, 극심한 가뭄·폭우 피해를 완전히 막지는 못한다. 출처국은 연구 주도 기관 소재국(스웨덴) 기준. 좌표는 케냐 서부 근사값."
     }
   ]
 }
