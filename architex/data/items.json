@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T21:02:21+09:00",
+  "last_updated": "2026-12-25T21:02:21+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3857,6 +3857,98 @@
       "lon": 34.5,
       "summary_ko": "국제곤충생리생태센터(ICIPE)가 케냐 서부 농가 642곳에서 12년간 모은 자료를 스웨덴 농업과학대 등 연구진이 분석한 결과, 동반식물로 해충을 쫓고 유인하는 '푸시-풀' 농법 밭의 옥수수 수확량은 헥타르당 평균 약 4.6톤으로 비교 밭(약 2.1톤)의 두 배를 웃돌았다. 장우기에 기온이 오르면 비교 밭의 수확은 줄었지만 푸시-풀 밭은 유지됐다. 단우기에 비가 매우 적거나 많을 때도 약 두 배의 수확을 냈다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 2026년 12월 기사이나 정확한 게재일은 확인하지 못했다(12월 23일경 추정). 자료는 2005~2016년 케냐 서부에 한정돼 다른 지역에 그대로 적용하기 어렵고, 극심한 가뭄·폭우 피해를 완전히 막지는 못한다. 출처국은 연구 주도 기관 소재국(스웨덴) 기준. 좌표는 케냐 서부 근사값."
+    },
+    {
+      "id": "2026-12-25-kinshasa-floods-115-dead",
+      "collected_at": "2026-12-25",
+      "published_date": "2026-12-25",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "콩고민주공화국 수도 킨샤사 홍수로 최소 115명 사망… 5,600가구 피해, 12명 실종",
+      "title_original": "Floods kill at least 115 in DR Congo's capital, affecting 5,600 households",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+      "region": "콩고민주공화국 킨샤사",
+      "source_countries": [
+        "QA"
+      ],
+      "related_countries": [
+        "CD"
+      ],
+      "lat": -4.32,
+      "lon": 15.31,
+      "summary_ko": "이번 주 월요일(21일) 시작된 폭우와 홍수로 콩고민주공화국 수도 킨샤사에서 최소 115명이 숨지고 12명이 실종됐다고 보건당국이 밝혔다. 사망자 중 81명은 수요일과 목요일 사이에 나왔다. 최소 5,600가구가 피해를 입고 보건시설 10곳 이상이 파손됐으며, 킨샤사 주지사는 담장 붕괴와 산사태, 하천 범람을 주된 원인으로 꼽았다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 세부 수치는 AP(WRAL 등)·France 24·호주 ABC 보도의 검색 요약과 대조했다. 피해 집계가 진행 중이어서 수치가 바뀔 수 있다. 이번 홍수에 대한 기후변화 기여도 분석은 확인하지 못했다. 좌표는 킨샤사 근사값."
+    },
+    {
+      "id": "2026-12-24-peru-san-gaban-death-toll-64",
+      "collected_at": "2026-12-25",
+      "published_date": "2026-12-24",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "페루 산가반 산사태 사망자 64명으로 늘어… 주민 1만여 명 고립 보도",
+      "title_original": "Death Toll From Landslide in Southern Peru Climbs to 64",
+      "source": "Reuters (U.S. News 게재)",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-24/death-toll-from-landslide-in-southern-peru-climbs-to-64",
+      "region": "페루 푸노주 산가반",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "PE"
+      ],
+      "lat": -13.44,
+      "lon": -70.4,
+      "summary_ko": "12월 21일 밤 페루 남부 푸노주 산가반에서 난 산사태의 사망자가 최소 64명으로 늘었다고 지역 당국이 24일 밝혔다. 산사태가 대양간고속도로 약 200m 구간을 덮쳐 푸노와 아마존 지역 마드레데디오스를 잇는 교통이 끊겼다. TRT 월드는 주민 1만 명 이상이 고립됐다고 전했다. 페루에서는 엘니뇨와 관련된 폭우가 이어지고 있다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 12월 23일 수집한 산가반 산사태 기사(당시 최소 23명 사망)의 후속 보도다. 직전 집계(사망 61명 시점)의 실종자는 60명이었으나 64명 집계 시점의 실종자 수는 확인하지 못했다. 출처국은 게재 매체 소재국(미국) 기준. 좌표는 산가반 일대 근사값."
+    },
+    {
+      "id": "2026-12-16-nap-global-network-2026-wrap-up",
+      "collected_at": "2026-12-25",
+      "published_date": "2026-12-16",
+      "type": "data_update",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "개도국 85곳 국가적응계획(NAP) 보유… \"이제 과제는 계획에서 이행으로\"",
+      "title_original": "2026 NAP Wrap Up: State of Play in National Adaptation Plans",
+      "source": "NAP Global Network",
+      "url": "https://napglobalnetwork.org/resource/2026-nap-wrap-up-state-of-play/",
+      "region": "글로벌",
+      "source_countries": [
+        "CA"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "NAP 글로벌 네트워크가 2026년 말 기준 국가적응계획 현황을 정리해, 개발도상국 85곳이 계획을 갖췄다고 밝혔다. 12월 1일까지 올해 새로 제출된 계획은 13건이다. 검토한 모든 계획이 역량 개발, 제도, 재원, 기술 등을 이행의 기반 요소로 꼽았고, 올해 제출분에는 모두 생태계 기반 적응 조치가 담겼다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 16일 발표 자료다. 같은 보고서를 소개한 PreventionWeb에는 개도국 수가 86곳으로 적혀 있어 1곳 차이가 나며 이유는 확인하지 못했다. 출처국은 사무국 운영기관(IISD) 소재국(캐나다) 기준. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-ncc-ai-divergent-emission-futures",
+      "collected_at": "2026-12-25",
+      "published_date": null,
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"AI, 2040년까지 누적 CO2 배출 최대 11% 늘릴 수도\"… 기후 친화적으로 쓰면 1.4% 감소",
+      "title_original": "Artificial intelligence drives divergent emission futures",
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/articles/s41558-026-02793-9",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "임페리얼칼리지런던 연구진 등이 참여한 시나리오 분석에서, AI가 빠르게 성장하면서 기후 목표와 어긋나게 쓰이면 2025~2040년 전 세계 누적 CO2 배출이 기준선보다 11%(538억 톤) 늘 수 있는 것으로 나타났다. 반대로 기후 목표에 맞춰 활용하면 1.4%(67억 톤) 줄어드는 것으로 추산됐다. AI를 산업과 화석연료 채굴 등에 어떻게 적용하느냐가 데이터센터 전력 소비보다 더 큰 영향을 줄 수 있다는 분석이다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 2026년 12월 보도된 논문이나 정확한 게재일은 확인하지 못했다(12월 16일경 추정). 11%는 단일 예측이 아니라 AI 고성장·기후 비정합 시나리오의 상단값이다. 출처국은 학술지 소재국(영국) 기준. 글로벌 주제라 좌표는 null."
     }
   ]
 }
