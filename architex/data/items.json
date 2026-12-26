@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T21:02:21+09:00",
+  "last_updated": "2026-12-26T21:02:38+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -3949,6 +3949,100 @@
       "lon": null,
       "summary_ko": "임페리얼칼리지런던 연구진 등이 참여한 시나리오 분석에서, AI가 빠르게 성장하면서 기후 목표와 어긋나게 쓰이면 2025~2040년 전 세계 누적 CO2 배출이 기준선보다 11%(538억 톤) 늘 수 있는 것으로 나타났다. 반대로 기후 목표에 맞춰 활용하면 1.4%(67억 톤) 줄어드는 것으로 추산됐다. AI를 산업과 화석연료 채굴 등에 어떻게 적용하느냐가 데이터센터 전력 소비보다 더 큰 영향을 줄 수 있다는 분석이다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 2026년 12월 보도된 논문이나 정확한 게재일은 확인하지 못했다(12월 16일경 추정). 11%는 단일 예측이 아니라 AI 고성장·기후 비정합 시나리오의 상단값이다. 출처국은 학술지 소재국(영국) 기준. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-25-paraguay-river-record-asuncion",
+      "collected_at": "2026-12-26",
+      "published_date": "2026-12-25",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "파라과이강, 아순시온서 1983년 기록 넘어 사상 최고 수위… 홍수 사망 28명·4만5천여 가구 피해",
+      "title_original": "Inundaciones: río Paraguay supera nuevamente su récord histórico en Asunción",
+      "source": "ABC Color",
+      "url": "https://abc.com.py/clima/2026/12/25/inundaciones-rio-paraguay-supera-su-record-historico-en-asuncion",
+      "region": "파라과이 아순시온",
+      "source_countries": [
+        "PY"
+      ],
+      "related_countries": [
+        "PY"
+      ],
+      "lat": -25.28,
+      "lon": -57.63,
+      "summary_ko": "파라과이강 수위가 수도 아순시온에서 1983년 5월에 세운 종전 최고 기록 9.01m를 넘어섰고, 26일 오전에는 9.09m까지 오른 것으로 보도됐다. 엘니뇨와 연관된 이번 홍수·폭풍우로 12월 8일 이후 28명이 숨졌고, 피해 가구는 4만5,600가구를 넘었다. 정부는 120일간의 비상사태를 선포했으며, 수위가 더 오를 수 있다는 전망이 나온다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 사망·피해 가구·수위 수치는 Última Hora, Brussels Times 등 여러 매체의 검색 요약에서 모은 것으로, 링크한 기사에 모두 실려 있는지는 확인하지 못했다. 28명에는 12월 8일 폭풍의 직접 사망 13명과 간접 사망으로 분류된 15명이 포함된다는 보도가 있다. 이재민 수는 매체별로 크게 달라 싣지 않았다. 좌표는 아순시온 근사값."
+    },
+    {
+      "id": "2026-12-25-ecuador-esmeraldas-landslides-17-dead",
+      "collected_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "성탄절 에콰도르 북부 에스메랄다스서 폭우 산사태로 최소 17명 사망… 8월 말 이후 누적 101명",
+      "title_original": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+      "region": "에콰도르 에스메랄다스주",
+      "source_countries": [
+        "QA"
+      ],
+      "related_countries": [
+        "EC"
+      ],
+      "lat": 0.96,
+      "lon": -79.65,
+      "summary_ko": "12월 25일 에콰도르 북부 해안 에스메랄다스주의 에스메랄다스·아타카메스 지역에서 폭우로 산사태가 나 최소 17명이 숨졌다고 로베르토 루케 인프라부 장관이 밝혔다. 국가위험관리청(SNGR)이 집계한 8월 29일~12월 25일 극한기상 사망자는 101명으로 늘었다. 당국은 이번 호우를 엘니뇨와 연관 짓고 있다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 사망자 수는 로이터·France 24·현지 매체 보도의 검색 요약과 대조했다. 초기 보도(신화통신 등)는 8명으로 전했으며 집계가 바뀔 수 있다. 101명은 이번 산사태만이 아닌 누적치로, 12월 22일 수록한 누적 85명 기사의 후속이다. 좌표는 에스메랄다스 근사값."
+    },
+    {
+      "id": "2026-12-16-plos-climate-us-farm-policy-maladaptation",
+      "collected_at": "2026-12-26",
+      "published_date": "2026-12-16",
+      "type": "paper",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "\"미국 농업보험·재해지원, 농가의 기후적응 오히려 막는다\"… PLOS 클라이밋 연구",
+      "title_original": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change",
+      "source": "PLOS Climate (EurekAlert 보도자료)",
+      "url": "https://www.eurekalert.org/news-releases/1155580",
+      "region": "미국",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 39.8,
+      "lon": -98.6,
+      "summary_ko": "미국 아이오와대 실비아 세키 등 연구진은 연방 작물보험 보조금과 재해지원 등 농업 위험관리 제도가 기후적응보다 기존 방식의 생산을 보상해 \"부적응(maladaptation)\"을 낳는다고 주장했다. 2025년 작물보험 보조금의 약 3분의 1이 옥수수에 돌아갔다. 연구진은 장기적인 사회·환경·재정 건전성을 고려한 제도 개편을 제안했다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 16일 발표 논문이다. 논문 원제는 \"Agricultural policy as maladaptation: Recent evidence from the United States\"(DOI 10.1371/journal.pclm.0000852)로 전해졌으며, 링크는 보도자료다. 저자들의 정책 분석·주장이 담긴 글이라는 점에 유의. 좌표는 미국 중심 근사값."
+    },
+    {
+      "id": "2026-12-17-npj-climate-action-fixed-targets",
+      "collected_at": "2026-12-26",
+      "published_date": "2026-12-17",
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"2050 넷제로 같은 고정 시한 목표, 감축에 역효과 낼 수도\"… npj 기후행동 논평",
+      "title_original": "The unintended consequences of fixed, time-bound mitigation targets",
+      "source": "npj Climate Action",
+      "url": "https://www.nature.com/articles/s44168-026-00476-x",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "샘 우덴, 크리스 그레이그, 이언 스태펄은 2050년 넷제로처럼 시한이 고정된 감축목표가 연구·옹호 활동·정책 이행에 미치는 영향을 검토하고, 이런 목표가 감축 진전을 오히려 해칠 수 있다고 주장했다. 더 유연한 접근이 효과적인 연구와 정책 이행을 가능하게 할 수 있다는 것이다. 다만 정책 반발을 고정 목표만으로 설명할 수는 없다고 저자들은 밝혔다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 17일 게재 글이다. 실증 연구가 아닌 관점(Perspective) 논문으로, 저자들의 견해다. 출처국은 학술지 소재국(영국) 기준. 글로벌 주제라 좌표는 null."
     }
   ]
 }
