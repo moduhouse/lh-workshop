@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:02:38+09:00",
+  "last_updated": "2026-12-27T21:02:19+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -4043,6 +4043,101 @@
       "lon": null,
       "summary_ko": "샘 우덴, 크리스 그레이그, 이언 스태펄은 2050년 넷제로처럼 시한이 고정된 감축목표가 연구·옹호 활동·정책 이행에 미치는 영향을 검토하고, 이런 목표가 감축 진전을 오히려 해칠 수 있다고 주장했다. 더 유연한 접근이 효과적인 연구와 정책 이행을 가능하게 할 수 있다는 것이다. 다만 정책 반발을 고정 목표만으로 설명할 수는 없다고 저자들은 밝혔다.",
       "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 17일 게재 글이다. 실증 연구가 아닌 관점(Perspective) 논문으로, 저자들의 견해다. 출처국은 학술지 소재국(영국) 기준. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-25-korea-cold-wave-alert-raised",
+      "collected_at": "2026-12-27",
+      "published_date": "2026-12-25",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "성탄절 전국 강추위… 특보구역 235곳 중 220곳 한파특보, 위기경보 '주의'로 격상",
+      "title_original": "성탄절 전국 강추위…정부, 위기경보 '주의' 격상",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665357",
+      "region": "대한민국",
+      "source_countries": [
+        "KR"
+      ],
+      "related_countries": [
+        "KR"
+      ],
+      "lat": 36.5,
+      "lon": 127.8,
+      "summary_ko": "행정안전부가 12월 25일 오후 1시부로 한파 재난 위기경보를 '관심'에서 '주의'로 올렸다. 기상청이 전국 235개 특보구역 중 220곳에 한파특보를 발표한 데 따른 선제 조치다. 26~27일 중부지방 아침 기온은 영하 15도 안팎까지 떨어지고 추위는 28일부터 누그러질 것으로 예보됐다. 정부는 한파쉼터 운영과 독거노인·쪽방 주민 안부 확인, 동파 취약시설 점검을 지시했다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 특보구역 수와 기온 전망은 서울경제·미디어파인 등 여러 매체의 검색 요약에서 모은 것으로, 링크한 기사에 모두 실려 있는지는 확인하지 못했다. 기온은 예보치이며 실제 관측값과 피해 집계는 확인하지 못했다. 이번 한파와 기후변화의 관련성을 다룬 자료는 아니다. 좌표는 대한민국 중심 근사값."
+    },
+    {
+      "id": "2026-12-26-us-noreaster-flood-alerts-62-million",
+      "collected_at": "2026-12-27",
+      "published_date": "2026-12-26",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "美 동부에 노이스터 접근… 6,200만 명 홍수 경보권, '폭탄 사이클론' 발달 가능성",
+      "title_original": "Nor'easter threatens post-Christmas travel as 62 million face flood alerts",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+      "region": "미국 북동부",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 40.7,
+      "lon": -74.0,
+      "summary_ko": "12월 27일 밤부터 29일까지 강한 노이스터(북동풍 폭풍)가 미국 동부를 지날 것으로 예보되면서 캐롤라이나에서 메인까지 약 6,200만 명이 홍수 관련 경보·주의보 대상에 들었다. 예상 강수량은 약 25~75mm, 많은 곳은 최대 100mm이며 해안에서는 시속 110km에 가까운 돌풍이 불 수 있다. 성탄 전야 폭우로 이미 불어난 일부 하천의 추가 범람이 우려된다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 수집 시점(12월 27일 21시 KST)에는 폭풍이 본격화하기 전이어서 수치는 모두 예보치이며 실제 피해가 아니다. '폭탄 사이클론' 발달 여부와 경로는 불확실하다. 경보 대상 인구는 매체별로 다르다(웨더채널은 5천만 명 이상). 게재일은 검색 결과상 보도 시점으로 추정했다. 강수량·풍속은 인치·마일을 환산한 근사값. 좌표는 뉴욕 근사값."
+    },
+    {
+      "id": "2026-12-08-england-flood-coastal-strategy-consultation",
+      "collected_at": "2026-12-27",
+      "published_date": "2026-12-08",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "영국 환경청, 잉글랜드 홍수·해안침식 국가전략 개정안 의견수렴… 내년 1월 12일까지",
+      "title_original": "Building a nation resilient to flooding and coastal change: have your say",
+      "source": "영국 환경청(Environment Agency)",
+      "url": "https://environmentagency.blog.gov.uk/2026/12/08/building-a-nation-resilient-to-flooding-and-coastal-change-have-your-say/",
+      "region": "영국 잉글랜드",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [
+        "GB"
+      ],
+      "lat": 52.5,
+      "lon": -1.5,
+      "summary_ko": "영국 환경청이 2020년에 만든 잉글랜드 '홍수·해안침식 위험관리 국가전략'의 개정안을 놓고 12월 8일 의견수렴을 시작했다. 개정안은 6개 우선과제로 구성되며, 방어시설과 함께 자연기반 홍수관리, 건물 단위 회복력 조치 등을 폭넓게 활용하는 방향을 담았다. 의견수렴은 2027년 1월 12일까지다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 8일 발표 자료다. 확정된 전략이 아니라 의견수렴 단계의 개정안이다. 환경단체들은 상습 침수 피해 주민 보호에 미흡하다고 비판한 것으로 보도됐다. 좌표는 잉글랜드 중심 근사값."
+    },
+    {
+      "id": "2026-ncc-clean-energy-acceleration-emissions-peak",
+      "collected_at": "2026-12-27",
+      "published_date": null,
+      "type": "paper",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "\"전기차·태양광·풍력, 2028년까지 수요발 배출 증가분 64~79% 상쇄\"… 정점 찍으려면 보급 더 빨라야",
+      "title_original": "A further acceleration of clean energy is needed for global CO2 emissions to peak and decline",
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/articles/s41558-026-02821-8",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "코린 르케레 등 연구진은 전기차와 태양광·풍력이 2028년까지 수요 증가에 따른 CO2 배출 증가분의 약 64~79%를 상쇄할 것으로 추산했다. 전 세계 화석연료 CO2 배출은 2019~2025년 연평균 0.8% 늘었다. 연구진은 청정에너지 보급이 더 빨라져야 배출이 정점을 지나 지속적으로 감소할 수 있다고 밝혔다.",
+      "confidence_note": "원문 직접 열람 불가 — 웹 검색 결과 요약 기반. 최근 1~2일 내 발표가 아니다. 게재일은 자료마다 11월 10일과 11월 30일로 엇갈려 null로 두었다. 앞서 수록한 '글로벌 탄소예산 2026'(2026년 배출 0.4% 감소 전망)과 관련된 연구다. 출처국은 학술지 소재국(영국) 기준. 글로벌 주제라 좌표는 null."
     }
   ]
 }
