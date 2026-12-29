@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:02:44+09:00",
+  "last_updated": "2026-12-29T21:02:14+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -4235,6 +4235,98 @@
       "lon": 126.95,
       "summary_ko": "한국에너지공단과 기후변화재단, 국가기후위기적응센터가 12월 24일 서울가든호텔에서 기후위기 대응·탄소중립 업무협약을 맺었다. 세 기관은 기후적응 정책·국제협력, 기후위험 저감·적응 역량 강화, 에너지·발전 부문 기후위기 대응 등 3개 분야에서 협력한다. 실무 워킹그룹을 꾸려 구체적인 과제를 발굴할 예정이다.",
       "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 24일 소식이다. 게재일은 협약일과 같은 날 나온 타 매체 보도를 근거로 추정했다. 예산이나 세부 사업이 확정된 것은 아닌 협약 단계다. 좌표는 서울 마포 근사값."
+    },
+    {
+      "id": "2026-12-29-wwa-annual-report-shifting-baseline",
+      "collected_at": "2026-12-29",
+      "published_date": "2026-12-29",
+      "type": "data_update",
+      "topics": [
+        "climate_general",
+        "disaster"
+      ],
+      "title_ko": "\"올해 심층분석한 극한기상 24건 중 19건, 기후변화가 키웠다\"… WWA 연례보고서",
+      "title_original": "Living on a shifting baseline: Extremes, El Niño and the humanitarian cost of severe weather in 2026",
+      "source": "World Weather Attribution(WWA)",
+      "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/",
+      "region": "글로벌",
+      "source_countries": [],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "세계기상귀속(WWA) 연구진이 2026년 극한기상 24건을 심층분석한 결과 19건에서 기후변화의 영향이 확인됐다. 2건은 결론을 내리지 못했고 3건은 변화의 증거가 없었다. 영향이 가장 뚜렷한 유형은 폭염이었으며, 연구진은 신속분석 기준에 든 142건 가운데 24건을 골라 분석했다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 세부 수치는 알자지라·몽가베이 등 2차 보도를 거쳐 확인했다. 분석 대상 24건은 자료 여건 등을 고려해 고른 것으로 무작위 표본이 아니어서, '전체 극한기상의 79%'로 일반화할 수 없다. WWA는 여러 나라 연구자의 협력체라 출처국은 비워 두었다. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-29-malaysia-floods-6575-evacuees",
+      "collected_at": "2026-12-29",
+      "published_date": "2026-12-29",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "말레이시아 몬순 홍수 이재민 6,575명… 테렝가누에 5,364명 집중",
+      "title_original": "Floods displace 6,575 people across several states",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/floods-displace-6-575-people-across-several-states",
+      "region": "말레이시아 테렝가누",
+      "source_countries": [
+        "MY"
+      ],
+      "related_countries": [
+        "MY"
+      ],
+      "lat": 5.0,
+      "lon": 103.0,
+      "summary_ko": "12월 29일 오전 기준 말레이시아 여러 주에서 홍수 이재민 6,575명이 대피소 59곳에 머물고 있다. 테렝가누주가 케마만·둥운·훌루테렝가누를 중심으로 5,364명으로 가장 많고, 조호르주는 메르싱·코타팅기의 대피소 7곳에 514명이 있다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 이재민 수는 시점별로 크게 바뀐다. 28일에는 7,900명대까지 보도됐고, 뉴스트레이츠타임스는 이후 4,221명으로 줄었다고 전했다(집계 시각 오후 5시 20분, 날짜는 확인하지 못함). 좌표는 테렝가누주 근사값."
+    },
+    {
+      "id": "2026-12-28-india-moes-weather-network-review",
+      "collected_at": "2026-12-29",
+      "published_date": "2026-12-28",
+      "type": "data_update",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "인도, 올해 우량관측소 6,724→10,100곳·기상레이더 47→54기로 확충… 조기경보 강화",
+      "title_original": "India Expands Weather Network and Early Warnings in 2026",
+      "source": "India CSR",
+      "url": "https://indiacsr.in/india-weather-monitoring-climate-risk-preparedness-2026/",
+      "region": "인도 뉴델리",
+      "source_countries": [
+        "IN"
+      ],
+      "related_countries": [
+        "IN"
+      ],
+      "lat": 28.61,
+      "lon": 77.21,
+      "summary_ko": "인도 지구과학부는 2026년 연말 결산에서 우량관측소를 6,724곳에서 10,100곳으로, 도플러 기상레이더를 47기에서 54기로 늘렸다고 밝혔다. 블록(기초 행정구역) 단위 강우 감시를 강화하려는 조치다. 케랄라 해안에는 3일 앞을 내다보는 해안 주의보도 새로 도입했다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 정부 발표를 옮긴 2차 보도이며 원 보도자료는 확인하지 못했다. 레이더 수는 정부의 다른 연말 브리핑에서 약 50기로 언급돼 차이가 있다. 관측망 확충으로 줄어든 인명·재산 피해는 제시되지 않았다. 게재일은 결산 발표일(12월 28일) 기준. 좌표는 뉴델리 근사값."
+    },
+    {
+      "id": "2026-12-21-ncc-editorial-funding-local-adaptation",
+      "collected_at": "2026-12-29",
+      "published_date": "2026-12-21",
+      "type": "paper",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "\"기후재원, 여전히 대형 사업 쏠림\"… 네이처 기후변화 사설, 소규모 주민 주도 보조금 확대 제안",
+      "title_original": "Funding for local adaptation",
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/articles/s41558-026-02843-2",
+      "region": "글로벌",
+      "source_countries": [
+        "GB"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "학술지 '네이처 기후변화'는 사설에서 국제 기후재원이 지역 단위 사업보다 크고 복잡한 사업에 쏠려 있다고 지적했다. 복잡한 승인 규정과 무거운 보고 의무가 자원이 부족한 지역 단체를 배제한다는 것이다. 대안으로 신청 절차를 줄이고 주민이 사업을 직접 제안·선정하는 소규모의 유연한 보조금 확대를 제시했다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 21일 게재 자료다. 동료심사를 거친 연구논문이 아니라 편집진의 사설(의견)이다. 글로벌 주제라 좌표는 null."
     }
   ]
 }
