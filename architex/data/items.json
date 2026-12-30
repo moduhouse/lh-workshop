@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:02:14+09:00",
+  "last_updated": "2026-12-30T21:02:11+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -4327,6 +4327,102 @@
       "lon": null,
       "summary_ko": "학술지 '네이처 기후변화'는 사설에서 국제 기후재원이 지역 단위 사업보다 크고 복잡한 사업에 쏠려 있다고 지적했다. 복잡한 승인 규정과 무거운 보고 의무가 자원이 부족한 지역 단체를 배제한다는 것이다. 대안으로 신청 절차를 줄이고 주민이 사업을 직접 제안·선정하는 소규모의 유연한 보조금 확대를 제시했다.",
       "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 21일 게재 자료다. 동료심사를 거친 연구논문이 아니라 편집진의 사설(의견)이다. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-29-bolivia-el-nino-20-dead",
+      "collected_at": "2026-12-30",
+      "published_date": "2026-12-29",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "볼리비아 엘니뇨發 폭우·폭염에 20명 사망·4명 실종… 내달 4일까지 호우 주황색 경보",
+      "title_original": "Bolivia reporta 20 muertos y 4 desaparecidos por eventos climáticos causados por El Niño",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/america/agencias/2026/12/29/bolivia-reporta-20-muertos-y-4-desaparecidos-por-eventos-climaticos-causados-por-el-nino/",
+      "region": "볼리비아 라파스",
+      "source_countries": [
+        "AR"
+      ],
+      "related_countries": [
+        "BO"
+      ],
+      "lat": -16.5,
+      "lon": -68.15,
+      "summary_ko": "볼리비아에서 12월 21~28일 폭우와 하천 범람, 폭염으로 20명이 숨지고 4명이 실종됐다. 사망자 가운데 10명은 라파스주 북부에서 나왔으며, 라파스 주정부는 '재난 상태'를 선포했다. 정부는 1월 4일까지 약 131개 시군에 영향을 줄 수 있는 호우에 주황색 경보를 내렸다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 사망자 수는 집계 시점과 기준에 따라 다르다. 인포바에의 같은 날 다른 기사는 19명(범람 16명·폭염 3명), UPI는 28일 14명으로 전했다. 세부 내용은 여러 매체 보도를 종합한 것이다. 좌표는 라파스 근사값."
+    },
+    {
+      "id": "2026-12-29-christian-aid-counting-the-cost-2026",
+      "collected_at": "2026-12-30",
+      "published_date": "2026-12-29",
+      "type": "data_update",
+      "topics": [
+        "disaster",
+        "climate_general"
+      ],
+      "title_ko": "\"올해 10대 기후재난 직접 피해만 1,360억 달러 이상\"… 크리스천에이드 연례보고서, 미국 폭풍이 최대",
+      "title_original": "Ten climate events of 2026 caused more than $136bn of damage, Christian Aid report says",
+      "source": "Irish Examiner",
+      "url": "https://www.irishexaminer.com/news/arid-41954944.html",
+      "region": "글로벌",
+      "source_countries": [
+        "IE"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "국제구호단체 크리스천에이드는 2026년 피해액 상위 10개 기후재난의 직접 피해가 1,360억 달러를 넘었다고 집계했다. 미국의 연쇄 폭풍이 544억 달러로 가장 컸고, 유럽 폭풍·홍수(268억 달러)와 유럽 가뭄(145억 달러)이 뒤를 이었다. 생산성 손실이나 이재민 발생 같은 간접 비용은 포함되지 않았다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 보고서 원문은 확인하지 못했고 2차 보도 기준이다. 게재일은 보고서 발표일(12월 29일)로 적었다. 피해액은 보험중개사 에이온(Aon) 추정치를 바탕으로 하며, 스페인·프랑스 산불 등 일부는 보험손실 기준이라 항목 간 단순 비교에 주의해야 한다. 자산 가치가 높은 나라의 피해가 크게 잡히는 집계 방식이다. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-29-frontiers-urban-climate-extremes-exposure",
+      "collected_at": "2026-12-30",
+      "published_date": "2026-12-29",
+      "type": "paper",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "\"도시민 폭염 노출 증가분의 60~69%, 온난화와 도시 성장이 겹친 결과\"… 2100년 아시아·아프리카에 부담 집중",
+      "title_original": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+      "source": "Frontiers in Science (Phys.org 보도)",
+      "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+      "region": "글로벌",
+      "source_countries": [
+        "CH",
+        "US"
+      ],
+      "related_countries": [],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "뉴욕대 티먼 맥피어슨 교수가 이끈 연구진이 4개 배출·발전 시나리오로 2100년까지 도시 인구의 극한 폭염·호우 노출을 추정했다. 폭염 노출 증가분 가운데 인구 증가만의 몫은 4% 이하, 기후변화만의 몫은 31~40%였고, 나머지 60~69%는 두 요인이 함께 작용한 결과였다. 연구진은 낙관적 시나리오에서도 적응 대책을 확대해야 한다고 밝혔다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 논문 DOI는 10.3389/fsci.2026.2012978. 이 연구가 추정한 것은 '노출'(극한기상을 겪는 사람 수와 빈도)이며 사망·피해·취약성 전망이 아니다. 글로벌 주제라 좌표는 null."
+    },
+    {
+      "id": "2026-12-29-korea-national-institute-climate-science",
+      "collected_at": "2026-12-30",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general",
+        "adaptation"
+      ],
+      "title_ko": "국립기후과학원 신설… 기후부 직제 개정안 국무회의 의결, 기후적응연구과 등 4개 과로 31일 출범",
+      "title_original": "기후에너지환경부, 기후과학원 신설…56명 증원",
+      "source": "재경일보(jkn.co.kr)",
+      "url": "https://news.jkn.co.kr/post/1206629",
+      "region": "대한민국 세종",
+      "source_countries": [
+        "KR"
+      ],
+      "related_countries": [
+        "KR"
+      ],
+      "lat": 36.48,
+      "lon": 127.29,
+      "summary_ko": "기후에너지환경부에 국립기후과학원을 새로 두는 직제 개정안이 12월 29일 국무회의에서 의결돼 31일부터 시행된다. 온실가스종합정보센터의 3개 팀과 국립환경과학원의 1개 과를 합쳐 기획조정과·감축이행분석연구과·기후적응연구과·온실가스정보센터로 구성된다. 순환경제정책실 등을 포함한 전체 개편으로 부처 인력은 56명 늘어난다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 기사 게재일은 확인하지 못해 null로 두었다(국무회의 의결일은 12월 29일). 정부 보도자료를 바탕으로 한 여러 매체 보도를 종합했다. 56명은 부처 전체 증원 규모로 기후과학원 인원이 아니다. 좌표는 정부세종청사 근사값이며 기후과학원 소재지는 확인하지 못했다."
     }
   ]
 }
