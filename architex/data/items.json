@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T21:02:11+09:00",
+  "last_updated": "2026-12-31T21:02:13+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -4423,6 +4423,127 @@
       "lon": 127.29,
       "summary_ko": "기후에너지환경부에 국립기후과학원을 새로 두는 직제 개정안이 12월 29일 국무회의에서 의결돼 31일부터 시행된다. 온실가스종합정보센터의 3개 팀과 국립환경과학원의 1개 과를 합쳐 기획조정과·감축이행분석연구과·기후적응연구과·온실가스정보센터로 구성된다. 순환경제정책실 등을 포함한 전체 개편으로 부처 인력은 56명 늘어난다.",
       "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 기사 게재일은 확인하지 못해 null로 두었다(국무회의 의결일은 12월 29일). 정부 보도자료를 바탕으로 한 여러 매체 보도를 종합했다. 56명은 부처 전체 증원 규모로 기후과학원 인원이 아니다. 좌표는 정부세종청사 근사값이며 기후과학원 소재지는 확인하지 못했다."
+    },
+    {
+      "id": "2026-12-31-china-adaptation-cost-522bn",
+      "collected_at": "2026-12-31",
+      "published_date": "2026-12-31",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "중국 \"기후적응에 2035년까지 연 최대 3조5천억 위안 필요\"… 유엔 제출 보고서서 비용 추정 상향",
+      "title_original": "China Says Climate Adaptation May Cost Over $500 Billion a Year",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-says-climate-adaptation-may-cost-over-500-billion-a-year",
+      "region": "중국",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "CN"
+      ],
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary_ko": "중국이 12월 30일(수) 유엔에 낸 투명성 보고서에서 2035년까지 기후변화 적응에 해마다 2조3천억~3조5천억 위안(상단 기준 약 5,220억 달러)이 필요하다고 추정했다. 2024년 공개된 이전 보고서의 추정치는 2060년까지 연 1조6천억 위안이었다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일은 URL 경로 기준. 두 추정치는 대상 기간(2035년까지 / 2060년까지)이 달라 단순 비교할 수 없다. 금액은 필요액 추정이며 확정 예산이 아니다. 보고서 원문은 확인하지 못했다. 좌표는 베이징 근사값."
+    },
+    {
+      "id": "2026-12-31-socal-new-year-storm-high-flood-risk",
+      "collected_at": "2026-12-31",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "새해 첫날 LA 일대 홍수위험 최고 등급 '높음'… 산불 피해지 토석류 우려, 로즈 퍼레이드도 연기",
+      "title_original": "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
+      "region": "미국 캘리포니아주 로스앤젤레스",
+      "source_countries": [
+        "US"
+      ],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 34.05,
+      "lon": -118.24,
+      "summary_ko": "미국 국립기상청이 2027년 1월 1일 벤투라·로스앤젤레스 카운티에서 샌버너디노에 이르는 지역에 과다강우 위험 4단계 중 최고인 '높음(High)'을 발령했다. 이 등급은 전체 날의 약 4%에만 내려지지만 홍수 피해액의 약 80%가 이런 날에 발생한다. 2025년 1월 산불 피해지의 토석류가 우려돼 대피 경고가 내려졌다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일을 확인하지 못해 null. 수집 시점(12월 31일)에는 예보·경고 단계로 실제 피해는 집계 전이다. 대피 경고와 로즈 퍼레이드 연기는 ABC7·OAN·Yahoo·Deadline 등 다른 매체 보도 기준이며, 퍼레이드의 새 일정은 토요일(1월 2일)이라는 보도가 있으나 ABC7은 '취소 또는 연기'로 표현했다. 12월 초 남부 캘리포니아 폭우와는 별개 사건이다."
+    },
+    {
+      "id": "2026-12-31-euronews-european-cities-adaptation",
+      "collected_at": "2026-12-31",
+      "published_date": "2026-12-31",
+      "type": "news",
+      "topics": [
+        "adaptation"
+      ],
+      "title_ko": "스펀지 도시부터 센강 냉방까지… 2026년 유럽 도시들의 기후적응 결산",
+      "title_original": "Sponge cities and river-powered cooling: How 5 European cities adapted to climate change in 2026",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in",
+      "region": "유럽",
+      "source_countries": [
+        "FR"
+      ],
+      "related_countries": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "lat": 48.86,
+      "lon": 2.35,
+      "summary_ko": "유로뉴스가 올해 유럽 도시 5곳의 기후적응 사례를 정리했다. 바르셀로나는 해수면 상승에 대비해 산트마르티 해안 공공공간 22헥타르를 재정비하고 있고, 밀라노는 빗물을 흡수하는 '스펀지' 사업 88건을 마쳤다. 파리는 일반 에어컨보다 전력을 35% 덜 쓰는 센강 물 냉방망을 확대하고 있다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일은 URL 경로 기준. 새 발표가 아닌 연말 결산 기사다. 다섯 도시 가운데 바르셀로나·밀라노·파리·기마랑이스(포르투갈)만 확인했고 나머지 한 곳은 확인하지 못했다. 좌표는 대표 도시로 파리를 쓴 근사값."
+    },
+    {
+      "id": "2026-12-22-eu-heatwave-plan-call-for-evidence",
+      "collected_at": "2026-12-31",
+      "published_date": "2026-12-22",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "disaster"
+      ],
+      "title_ko": "EU, '유럽 폭염계획' 의견수렴 착수… 내년 1월 27일까지, 2분기 채택 목표",
+      "title_original": "Commission seeks feedback to prepare the European Heatwave Plan",
+      "source": "European Commission",
+      "url": "https://environment.ec.europa.eu/news/commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en",
+      "region": "유럽연합(벨기에 브뤼셀)",
+      "source_countries": [
+        "BE"
+      ],
+      "related_countries": [],
+      "lat": 50.85,
+      "lon": 4.35,
+      "summary_ko": "유럽연합 집행위원회가 '유럽 폭염계획' 마련을 위한 의견수렴을 12월 22일 시작했다. 조기경보 개선, 보건 대비, 도시 적응·냉방, 취약계층 지원이 네 축이다. 집행위는 2027년 2분기에 계획을 채택할 예정이다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 최근 1~2일이 아닌 12월 22일 발표로, 의견수렴이 진행 중이어서 포함했다. 채택 시점은 2차 보도 기준이며 바뀔 수 있다. EU 전체가 대상이라 관련국은 비워 두었다. 좌표는 브뤼셀 근사값."
+    },
+    {
+      "id": "2026-12-uk-cbam-initial-rates-2027",
+      "collected_at": "2026-12-31",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "영국판 탄소국경세 1월 1일 시행… 철강 톤당 10.33파운드 등 첫 분기 요율 공개",
+      "title_original": "UK announces initial CBAM rates",
+      "source": "EUROMETAL",
+      "url": "https://eurometal.net/uk-announces-initial-cbam-rates/",
+      "region": "영국",
+      "source_countries": [],
+      "related_countries": [
+        "GB"
+      ],
+      "lat": 51.51,
+      "lon": -0.13,
+      "summary_ko": "영국 탄소국경조정제도(CBAM)가 2027년 1월 1일 시행된다. 영국 국세청(HMRC)이 공개한 1분기 요율은 CO2 환산 톤당 알루미늄 10.43파운드, 철강 10.33파운드, 수소 9.85파운드, 시멘트 9.36파운드, 비료 1.55파운드다. 첫 신고·납부 기한은 2028년 5월 31일이다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일을 확인하지 못해 null(요율 공개일은 매체에 따라 12월 17일 또는 18일). 알루미늄·비료 요율과 납부 기한은 다른 2차 자료 기준이며, 영국 정부 원문은 확인하지 못했다. 매체 소재국을 확인하지 못해 출처국은 비워 두었다. 좌표는 런던 근사값."
     }
   ]
 }
