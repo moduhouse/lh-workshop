@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T21:02:23+09:00",
+  "last_updated": "2027-01-02T21:02:41+09:00",
   "items": [
     {
       "id": "2026-11-01-ipcc65-suspend",
@@ -4685,6 +4685,127 @@
       "lon": -4.01,
       "summary_ko": "아프리카개발은행그룹이 청년 기후기업 육성 사업 '유스어댑트(YouthADAPT)'의 새 단계에 614만 달러를 승인했다. 공모로 뽑은 자본공급기관 10곳이 청년 소유 기후기업 100곳을 지원하며, 이 중 절반 이상은 여성 소유 기업이다. 은행은 민간투자 2,560만 달러를 포함해 3,840만 달러가 동원될 것으로 기대한다.",
       "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일이 검색 결과마다 달라(승인일 2026년 12월 10일, 게재일 2027년 1월 1일로 요약됨) null로 두었다. 은행 자체 발표로 이해당사자 자료이며, 동원 금액은 실적이 아닌 기대치다. 대상국을 확인하지 못해 관련국은 비워 두었다. 좌표는 본부 소재지 아비장 근사값."
+    },
+    {
+      "id": "2027-01-01-peru-el-nino-emergency-1200-districts",
+      "collected_at": "2027-01-02",
+      "published_date": "2027-01-01",
+      "type": "news",
+      "topics": [
+        "disaster",
+        "adaptation"
+      ],
+      "title_ko": "페루, 엘니뇨 폭우 대비 1,200여 개 구에 60일 비상사태… 22개 주와 카야오 포함",
+      "title_original": "Fenómeno El Niño: Gobierno declara emergencia en más de 1.200 distritos por el riesgo de lluvias",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/peru/2027/01/01/fenomeno-el-nino-gobierno-declara-emergencia-en-mas-de-1200-distritos-por-el-riesgo-de-lluvias/",
+      "region": "페루",
+      "source_countries": [
+        "AR"
+      ],
+      "related_countries": [
+        "PE"
+      ],
+      "lat": -12.05,
+      "lon": -77.04,
+      "summary_ko": "페루 정부가 엘니뇨에 따른 집중호우 위험이 임박했다며 22개 주와 카야오의 1,200여 개 구(distrito)에 60일간 비상사태를 선포했다. 1월 1일 관보에 실린 대통령령 172-2026-PCM에 따른 조치로, 지방정부의 대응 능력을 넘어선 '4단계' 비상사태로 분류됐다. 피해 발생 뒤가 아니라 위험에 앞서 내린 선제 조치다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일은 URL 날짜 기준. 선포 내용은 관보(El Peruano)와 안디나통신 등 여러 매체 검색 요약에서 일치한다. 구의 수는 '1,200여 개'와 '1,296개'로 보도가 엇갈려 관보 부속서 확인이 필요하다. 좌표는 수도 리마 근사값."
+    },
+    {
+      "id": "2027-01-02-california-storm-peak-santa-clarita-homes",
+      "collected_at": "2027-01-02",
+      "published_date": "2027-01-02",
+      "type": "news",
+      "topics": [
+        "disaster"
+      ],
+      "title_ko": "캘리포니아 새해 폭풍 정점… 샌타클래리타 이동식 주택 강물에 휩쓸리고 1명 실종, 4만여 곳 정전",
+      "title_original": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "source": "Reuters (TimesLIVE 전재)",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-winter-storm-batters-california-spawns-tornadoes-cuts-power-as-flooding-threatens/",
+      "region": "미국 캘리포니아주 남부",
+      "source_countries": [],
+      "related_countries": [
+        "US"
+      ],
+      "lat": 34.41,
+      "lon": -118.47,
+      "summary_ko": "엘니뇨로 강해진 겨울 폭풍이 1월 1일 미국 캘리포니아에서 정점에 달해 홍수와 토석류, 토네이도, 시에라네바다 폭설이 이어졌다. 샌타클래리타에서는 불어난 샌타클래라강이 이동식 주택을 쓸어갔고, 애플밸리에서는 차량이 급류에 휩쓸린 25세 남성이 실종됐다. 금요일 저녁 기준 4만1천여 가구·사업장이 정전됐다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일은 URL 날짜 기준. 12월 31일·1월 1일 수집한 LA 폭풍 기사의 후속이다. 휩쓸린 주택 수(2채)와 실종자 나이는 CBS LA·KTLA·ABC7·CNN 보도를 함께 참고했다. 정전 규모는 매체와 시각에 따라 1만8천~6만3천여 곳으로 차이가 크다. 확인된 사망자 보도는 찾지 못했으며 피해는 잠정치다. 통신사 기사의 전재본이라 출처국은 비워 두었다. 좌표는 샌타클래리타 근사값."
+    },
+    {
+      "id": "2027-01-global-temps-above-2c-el-nino-pacific",
+      "collected_at": "2027-01-02",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general",
+        "disaster"
+      ],
+      "title_ko": "지구 기온 다시 산업화 이전 대비 2℃ 초과… 기록적 엘니뇨에 피지 가뭄 비상사태",
+      "title_original": "Global temperatures rise again as record El Niño batters the Pacific",
+      "source": "Dukagjini (가디언 인용)",
+      "url": "https://www.dukagjini.com/en/2027/1/global-temperatures-rise-record-el-nino-batters-pacific/",
+      "region": "글로벌",
+      "source_countries": [],
+      "related_countries": [
+        "FJ",
+        "WS",
+        "EC"
+      ],
+      "lat": null,
+      "lon": null,
+      "summary_ko": "기록적 엘니뇨가 이어지는 가운데 지구 평균기온이 다시 산업화 이전보다 2℃ 넘게 높아졌다고 가디언을 인용한 매체들이 전했다. 피지는 가뭄 비상사태를 선포했고 사모아는 엘니뇨 비상대응을 연장했다. 에콰도르에서는 8월 이후 관련 호우로 최소 108명이 숨진 것으로 전해졌다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일을 확인하지 못해 null(URL상 2027년 1월). 가디언 원문을 찾지 못해 이를 인용한 2차 보도를 실었으며, 2℃ 초과 수치는 코페르니쿠스 등 1차 자료로 확인하지 못했다. 일시적 초과로 보이며, 장기 평균을 기준으로 하는 파리협정 목표의 초과를 뜻하지 않는다. 에콰도르 사망자 집계 기간은 매체마다 다르다."
+    },
+    {
+      "id": "2027-01-01-korea-climate-energy-rules-2027",
+      "collected_at": "2027-01-02",
+      "published_date": null,
+      "type": "news",
+      "topics": [
+        "climate_general"
+      ],
+      "title_ko": "새해 기후·에너지 제도 바뀐다… RPS 대신 재생에너지 계약시장, 기후대응기금 7조6천억 원으로 통합",
+      "title_original": "전기차 지원 43만대·우유팩 분리배출...새 기후·에너지·환경 제도는",
+      "source": "데일리한국",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440295",
+      "region": "대한민국",
+      "source_countries": [
+        "KR"
+      ],
+      "related_countries": [
+        "KR"
+      ],
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary_ko": "1월 1일부터 신재생에너지 공급의무화(RPS)가 끝나고, 신규 설비가 경쟁입찰을 거쳐 한국전력과 20년 고정가격 계약을 맺는 재생에너지 계약시장이 시작됐다. 에너지 특별회계는 폐지돼 7조6,009억 원 규모의 기후대응기금으로 통합 운용된다. 전기차 지원 물량은 지난해 30만 대에서 43만 대로 늘어난다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일을 확인하지 못해 null(네이트 전재본은 1월 1일자). 세부 내용은 같은 주제를 다룬 여러 매체의 검색 요약을 종합한 것이어서 일부는 이 기사에 없을 수 있다. 시행령·고시 원문은 확인하지 못했다. 좌표는 서울 근사값."
+    },
+    {
+      "id": "2026-12-28-korea-2027-climate-response-test",
+      "collected_at": "2027-01-02",
+      "published_date": "2026-12-28",
+      "type": "news",
+      "topics": [
+        "adaptation",
+        "climate_general"
+      ],
+      "title_ko": "기후재난 다음은 '청구서'… 기후부 2027년 지출 25조 원, 대심도 빗물터널 등 적응 투자 시험대",
+      "title_original": "기록적 폭염·폭우, 기후재난 다음은 '청구서'…2027년 기후대응 시험대",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/economy/env-policy/6399612",
+      "region": "대한민국",
+      "source_countries": [
+        "KR"
+      ],
+      "related_countries": [
+        "KR"
+      ],
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary_ko": "뉴스1이 2027년 한국의 기후대응이 재난 피해 대비와 온실가스 감축을 함께 해내야 하는 시험대에 섰다고 진단했다. 기후에너지환경부의 2027년 예산·기금 총지출은 15.8% 늘어난 25조1,986억 원으로, 강남역·광화문 대심도 빗물터널과 이동식 해수담수화 시설이 포함됐다. 폭염·호우 경보가 실제 대피로 이어지는지가 과제로 꼽혔다.",
+      "confidence_note": "원문 직접 열람 불가(세션 네트워크 정책) — 웹 검색 결과 요약 기반. 게재일은 네이트 전재본 URL의 날짜(12월 28일) 기준이며, 최근 1~2일보다 앞선 기사다. 전망·분석 기사이고 예산 수치는 기사 기준으로 정부 원자료와 대조하지 못했다. 좌표는 서울 근사값."
     }
   ]
 }
